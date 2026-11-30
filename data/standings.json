@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T19:41:57.862166+00:00",
+  "last_updated": "2026-11-30T11:09:58.257537+00:00",
   "conferences": {
     "mhockey": {
       "teams": [
@@ -69,12 +69,12 @@
             "ga": 21
           },
           "overall": {
-            "gp": 14,
+            "gp": 15,
             "w": 7,
-            "l": 5,
+            "l": 6,
             "t": 2,
-            "gf": 49,
-            "ga": 40
+            "gf": 52,
+            "ga": 44
           },
           "is_umaine": false
         },
@@ -194,12 +194,12 @@
             "ga": 14
           },
           "overall": {
-            "gp": 11,
+            "gp": 12,
             "w": 8,
             "l": 3,
-            "t": 0,
-            "gf": 42,
-            "ga": 26
+            "t": 1,
+            "gf": 44,
+            "ga": 28
           },
           "is_umaine": false
         },
@@ -298,12 +298,12 @@
             "ga": 16
           },
           "overall": {
-            "gp": 16,
-            "w": 12,
+            "gp": 17,
+            "w": 13,
             "l": 2,
             "t": 2,
-            "gf": 65,
-            "ga": 25
+            "gf": 68,
+            "ga": 27
           },
           "is_umaine": false
         },
@@ -542,9 +542,9 @@
           "school": "UMass Lowell",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "6-2",
+          "overall": "6-3",
           "pct": ".000",
-          "streak": "W2",
+          "streak": "L1",
           "is_umaine": false
         },
         {
@@ -560,19 +560,19 @@
           "school": "New Hampshire",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "4-4",
+          "overall": "5-4",
           "pct": ".000",
-          "streak": "L2",
+          "streak": "W1",
           "is_umaine": false
         },
         {
-          "school": "Maine",
+          "school": "Bryant",
           "conference": "0-0",
           "conference_pct": ".000",
           "overall": "4-5",
           "pct": ".000",
-          "streak": "W2",
-          "is_umaine": true
+          "streak": "W1",
+          "is_umaine": false
         },
         {
           "school": "UAlbany",
@@ -584,6 +584,15 @@
           "is_umaine": false
         },
         {
+          "school": "Maine",
+          "conference": "0-0",
+          "conference_pct": ".000",
+          "overall": "4-6",
+          "pct": ".000",
+          "streak": "L1",
+          "is_umaine": true
+        },
+        {
           "school": "UMBC",
           "conference": "0-0",
           "conference_pct": ".000",
@@ -593,30 +602,21 @@
           "is_umaine": false
         },
         {
-          "school": "Bryant",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "3-5",
-          "pct": ".000",
-          "streak": "L1",
-          "is_umaine": false
-        },
-        {
           "school": "Vermont",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "3-6",
+          "overall": "3-7",
           "pct": ".000",
-          "streak": "L3",
+          "streak": "L4",
           "is_umaine": false
         },
         {
           "school": "NJIT",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "1-8",
+          "overall": "1-9",
           "pct": ".000",
-          "streak": "L6",
+          "streak": "L7",
           "is_umaine": false
         }
       ]
@@ -629,9 +629,9 @@
           "school": "Bryant",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "6-1",
+          "overall": "7-1",
           "pct": ".000",
-          "streak": "L1",
+          "streak": "W1",
           "is_umaine": false
         },
         {
@@ -674,9 +674,9 @@
           "school": "New Hampshire",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "5-3",
+          "overall": "5-4",
           "pct": ".000",
-          "streak": "L1",
+          "streak": "L2",
           "is_umaine": false
         },
         {
