@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-11-30T11:09:58.257537+00:00",
+  "last_updated": "2026-12-01T00:38:52.864261+00:00",
   "articles": [
+    {
+      "title": "Men's basketball hosts UMA on Tuesday Night",
+      "url": "https://goblackbears.com/news/2026/11/30/mens-basketball-mens-basketball-hosts-uma-on-tuesday-night",
+      "summary": "The University of Maine men's basketball program is set to host UMA on Tuesday night.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/DSC00427__1_.jpg",
+      "published": "Mon, 30 Nov 2026 14:00:00 EST",
+      "sport": "Men's Basketball",
+      "source": "goblackbears"
+    },
+    {
+      "title": "Franz named America East Rookie of the Week",
+      "url": "https://goblackbears.com/news/2026/11/30/mens-basketball-franz-named-america-east-rookie-of-the-week",
+      "summary": "The America East Conference announced on Monday afternoon that Hudson Franz of the men's basketball program was named the Rookie of the Week in the conference.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/DSC00088.JPG",
+      "published": "Mon, 30 Nov 2026 13:00:00 EST",
+      "sport": "Men's Basketball",
+      "source": "goblackbears"
+    },
     {
       "title": "Men's basketball falls in tournament finale against Niagara",
       "url": "https://goblackbears.com/news/2026/11/29/mens-basketball-mens-basketball-falls-in-tournament-finale-against-niagara",
@@ -8,6 +26,15 @@
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/562A9641.jpg",
       "published": "Sun, 29 Nov 2026 14:12:00 EST",
       "sport": "Men's Basketball",
+      "source": "goblackbears"
+    },
+    {
+      "title": "PREVIEW: Men's hockey renews Border Battle at UNH this weekend",
+      "url": "https://goblackbears.com/news/2026/11/29/mens-ice-hockey-preview-mens-hockey-renews-border-battle-at-unh-this-weekend",
+      "summary": "Puck drop is set for 7 p.m. on both Friday, Dec. 4 and Saturday, Dec. 5.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/IMG_4791.jpg",
+      "published": "Sun, 29 Nov 2026 11:00:00 EST",
+      "sport": "Men's Ice Hockey",
       "source": "goblackbears"
     },
     {
@@ -62,33 +89,6 @@
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/25/LindseyPellett-0928.jpg",
       "published": "Wed, 25 Nov 2026 11:00:00 EST",
       "sport": "Men's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "PREVIEW: Maine to meet #11 Kentucky, Tulane at Daytona Beach Classic",
-      "url": "https://goblackbears.com/news/2026/11/24/womens-basketball-preview-maine-to-meet-11-kentucky-tulane-at-daytona-beach-classic",
-      "summary": "ORONO, Maine -- Following a four-game homestand, the University of Maine women's basketball team will compete at the 2026 Daytona Beach Classic on Nov. 27 and 28. The Black Bears will open play on Friday at 4:45 p.m. against No. 11 Kentucky before meeting Tulane on Saturday at 11 a.m.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/gruber-oregon.png",
-      "published": "Tue, 24 Nov 2026 23:14:00 EST",
-      "sport": "Women's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "CAA announces 2026 All-Conference Teams",
-      "url": "https://goblackbears.com/news/2026/11/24/football-caa-annoucnes-2026-all-conference-teams",
-      "summary": "The CAA announced on Tuesday afternoon that nine Black Bears on the University of Maine football program earned a spot on an All-Conference Team or were an Honorable Mention.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/FB_2026.png",
-      "published": "Tue, 24 Nov 2026 16:00:00 EST",
-      "sport": "Football",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Holiday Ticket Deals Available Across Maine Athletics",
-      "url": "https://goblackbears.com/news/2026/11/24/womens-ice-hockey-holiday-ticket-deals-available-across-maine-athletics",
-      "summary": "ORONO, Maine -- Black Bear Nation can secure seats to a selection of upcoming games with several holiday ticket offers and opportunities across three sports. All deals begin on Black Friday, Nov. 27 and will run through Cyber Monday on Nov. 30.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/landscape.jpg",
-      "published": "Tue, 24 Nov 2026 15:51:00 EST",
-      "sport": "Men's Basketball, Women's Basketball, Women's Ice Hockey",
       "source": "goblackbears"
     },
     {
@@ -164,12 +164,30 @@
       "source": "goblackbears"
     },
     {
-      "title": "PREVIEW: Men's hockey heads to #20/18 Vermont for two-game series",
-      "url": "https://goblackbears.com/news/2026/11/8/mens-ice-hockey-preview-mens-hockey-heads-to-vermont-for-two-game-series",
-      "summary": "The Black Bears and Catamounts will meet on Friday and Saturday at Gutterson Fieldhouse.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/8/IMG_0144.jpg",
-      "published": "Sun, 8 Nov 2026 08:50:00 EST",
-      "sport": "Men's Ice Hockey",
+      "title": "Woods to miss remainder of 2026-27 season",
+      "url": "https://goblackbears.com/news/2026/11/30/womens-basketball-woods-to-miss-remainder-of-2026-27-season",
+      "summary": "ORONO, Maine \u2013 University of Maine head women's basketball coach Amy Vachon has announced that Lala Woods will miss the remainder of the 2026-27 season due to a knee injury suffered on Nov. 22 in a game against Penn.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/12/wood-action-siena.png",
+      "published": "Mon, 30 Nov 2026 17:39:00 EST",
+      "sport": "Women's Basketball",
+      "source": "goblackbears"
+    },
+    {
+      "title": "PREVIEW: Maine to meet #11 Kentucky, Tulane at Daytona Beach Classic",
+      "url": "https://goblackbears.com/news/2026/11/24/womens-basketball-preview-maine-to-meet-11-kentucky-tulane-at-daytona-beach-classic",
+      "summary": "ORONO, Maine -- Following a four-game homestand, the University of Maine women's basketball team will compete at the 2026 Daytona Beach Classic on Nov. 27 and 28. The Black Bears will open play on Friday at 4:45 p.m. against No. 11 Kentucky before meeting Tulane on Saturday at 11 a.m.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/gruber-oregon.png",
+      "published": "Tue, 24 Nov 2026 23:14:00 EST",
+      "sport": "Women's Basketball",
+      "source": "goblackbears"
+    },
+    {
+      "title": "Holiday Ticket Deals Available Across Maine Athletics",
+      "url": "https://goblackbears.com/news/2026/11/24/womens-ice-hockey-holiday-ticket-deals-available-across-maine-athletics",
+      "summary": "ORONO, Maine -- Black Bear Nation can secure seats to a selection of upcoming games with several holiday ticket offers and opportunities across three sports. All deals begin on Black Friday, Nov. 27 and will run through Cyber Monday on Nov. 30.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/landscape.jpg",
+      "published": "Tue, 24 Nov 2026 15:51:00 EST",
+      "sport": "Men's Basketball, Women's Basketball, Women's Ice Hockey",
       "source": "goblackbears"
     },
     {
@@ -218,15 +236,6 @@
       "source": "goblackbears"
     },
     {
-      "title": "Fitzpatrick collects second America East Player of the Week accolade",
-      "url": "https://goblackbears.com/news/2026/11/16/womens-basketball-fitzpatrick-collects-second-america-east-player-of-the-week-accolade",
-      "summary": "ORONO, Maine -- For the second consecutive week, Maddie Fitzpatrick has been named the America East Player of the Week as announced by the league on Monday morning.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/16/fitzpatrick-oregon-2.png",
-      "published": "Mon, 16 Nov 2026 11:00:00 EST",
-      "sport": "Women's Basketball",
-      "source": "goblackbears"
-    },
-    {
       "title": "Men's basketball falls at UMass on Saturday night",
       "url": "https://goblackbears.com/news/2026/11/21/mens-basketball-mens-basketball-falls-at-umass-on-saturday-night",
       "summary": "The University of Maine men's basketball program was defeated by UMass on Saturday night.",
@@ -254,21 +263,12 @@
       "source": "goblackbears"
     },
     {
-      "title": "PREVIEW: Men's basketball begins five-game road trip on Thursday night at Quinnipiac",
-      "url": "https://goblackbears.com/news/2026/11/18/mens-basketball-preview-mens-basketball-begins-five-game-road-trip-on-thursday-night-at-quinnipiac",
-      "summary": "The University of Maine men's basketball program heads to Quinnipiac on Thursday night to begin a five-game road trip.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/18/562A1544.jpg",
-      "published": "Wed, 18 Nov 2026 09:30:00 EST",
-      "sport": "Men's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Men's basketball comes up short in late comeback effort against Drexel",
-      "url": "https://goblackbears.com/news/2026/11/14/mens-basketball-mens-basketball-comes-up-short-in-late-comeback-effort-against-drexel",
-      "summary": "The University of Maine men's basketball program was defeated by Drexel on Saturday afternoon.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/14/DSC09556.jpg",
-      "published": "Sat, 14 Nov 2026 15:04:00 EST",
-      "sport": "Men's Basketball",
+      "title": "CAA announces 2026 All-Conference Teams",
+      "url": "https://goblackbears.com/news/2026/11/24/football-caa-annoucnes-2026-all-conference-teams",
+      "summary": "The CAA announced on Tuesday afternoon that nine Black Bears on the University of Maine football program earned a spot on an All-Conference Team or were an Honorable Mention.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/FB_2026.png",
+      "published": "Tue, 24 Nov 2026 16:00:00 EST",
+      "sport": "Football",
       "source": "goblackbears"
     },
     {
@@ -553,6 +553,16 @@
       "author": "Larry Mahoney"
     },
     {
+      "title": "UMaine women\u2019s basketball loses leading scorer for season due to knee injury",
+      "url": "https://www.bangordailynews.com/2026/11/30/sports/college-basketball/umaine-womens-basketball-lala-woods-knee-injury/",
+      "summary": "Lala Woods injured her left knee in an 85-80 overtime win over Virginia Commonwealth University on Nov. 19.",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 00:14:18 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
       "title": "Niagara upends UMaine men\u2019s hoops in Lafayette tourney final",
       "url": "https://www.bangordailynews.com/2026/11/29/sports/niagara-upends-umaine-mens-hoops-in-lafayette-tourney-final/",
       "summary": "The Purple Eagles rattled off a 26-10 run to open the second half and built a 19-point lead on their way to a 89-80 win.",
@@ -723,12 +733,12 @@
       "author": "Larry Mahoney"
     },
     {
-      "title": "UMaine men\u2019s basketball nonconference schedule features 6 opponents from last season",
-      "url": "https://www.bangordailynews.com/2026/08/04/sports/college-basketball/umaine-mens-basketball-nonconference-schedule-2026-7-season/",
-      "summary": "The Black Bears lost to five of those six opponents last season.",
+      "title": "UMaine punter named to All-New England Division I team",
+      "url": "https://www.bangordailynews.com/2026/11/30/sports/college-football/umaine-punter-anthony-pecorella-all-new-england-division-i-team/",
+      "summary": "Anthony Pecorella averaged a program-record 43.9 yards per punt for the Black Bears.",
       "image": "",
-      "published": "Tue, 04 Aug 2026 18:04:48 +0000",
-      "sport": "College Basketball",
+      "published": "Tue, 01 Dec 2026 00:21:17 +0000",
+      "sport": "College Football",
       "source": "bdn",
       "author": "Larry Mahoney"
     },
@@ -903,14 +913,14 @@
       "author": "Larry Mahoney"
     },
     {
-      "title": "UMaine football looking to snap 4-game losing streak",
-      "url": "https://www.bangordailynews.com/2026/10/02/sports/college-football/umaine-football-looking-to-snap-4-game-losing-streak/",
-      "summary": "The Black Bears will play Coastal Athletic Association newcomer Sacred Heart at 3:30 p.m. Saturday in Orono.",
+      "title": "Her mom was 1998 Miss Maine Basketball. Now, Kamila Sockabasin is writing her own story at Orono.",
+      "url": "https://www.bangordailynews.com/2026/11/30/sports/high-school-basketball/orono-maine-girls-basketball-kamila-sockabasin/",
+      "summary": "Kamila Sockabasin is primed for a standout season as a senior forward for the Orono Red Riots.",
       "image": "",
-      "published": "Fri, 02 Oct 2026 20:53:23 +0000",
-      "sport": "College Football",
+      "published": "Mon, 30 Nov 2026 18:36:51 +0000",
+      "sport": "High School Basketball",
       "source": "bdn",
-      "author": "Larry Mahoney"
+      "author": "Trey Stewart"
     },
     {
       "title": "Cornell hockey withstands UMaine rally after building 3-goal lead",
