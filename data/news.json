@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-12-01T00:38:52.864261+00:00",
+  "last_updated": "2026-12-01T18:44:38.356585+00:00",
   "articles": [
+    {
+      "title": "PREVIEW: Women's Hockey returns home to face New Hampshire",
+      "url": "https://goblackbears.com/news/2026/12/1/womens-ice-hockey-preview-womens-hockey-returns-home-to-face-new-hampshire",
+      "summary": "The University of Maine women's hockey program returns to Alfond Arena to face New Hampshire on Friday Dec. 4 and Saturday Dec. 5. Puck drops are set for 6:30 and 5:00 respectively.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/16/IMG_1930.jpg",
+      "published": "Tue, 1 Dec 2026 09:20:00 EST",
+      "sport": "Women's Ice Hockey",
+      "source": "goblackbears"
+    },
+    {
+      "title": "Honor your UMaine Heros Today on Giving Tuesday",
+      "url": "https://goblackbears.com/news/2026/12/1/athletic-development-honor-your-umaine-heros-today-on-giving-tuesday",
+      "summary": "On this Giving Tuesday, let's celebrate our UMaine Heroes and show them just how much they mean to us. Who will you honor?",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/Hero_Logo_-_Classic_Dark_Blue-1920.png",
+      "published": "Tue, 1 Dec 2026 01:00:00 EST",
+      "sport": "Athletic Development",
+      "source": "goblackbears"
+    },
     {
       "title": "Men's basketball hosts UMA on Tuesday Night",
       "url": "https://goblackbears.com/news/2026/11/30/mens-basketball-mens-basketball-hosts-uma-on-tuesday-night",
@@ -71,24 +89,6 @@
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/gruber-kentucky.png",
       "published": "Fri, 27 Nov 2026 19:45:00 EST",
       "sport": "Women's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Men's basketball takes down Le Moyne in the opening game of the Lafayette Classic",
-      "url": "https://goblackbears.com/news/2026/11/27/mens-basketball-mens-basketball-takes-down-le-moyne-in-the-opening-game-of-the-lafayette-classic",
-      "summary": "The University of Maine men's basketball program picked up the win in the opening game of the Lafayette Classic over Le Moyne in overtime, 90-86.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/DSC00362.JPG",
-      "published": "Fri, 27 Nov 2026 16:45:00 EST",
-      "sport": "Men's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "PREVIEW: Men's basketball set to compete in Lafayette Classic",
-      "url": "https://goblackbears.com/news/2026/11/25/mens-basketball-preview-mens-basketball-set-to-compete-in-lafayette-classic",
-      "summary": "The University of Maine men's basketball program is set to compete in the Lafayette Classic from Nov. 27-29. Maine will play three games in the three days as part of the tournament.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/25/LindseyPellett-0928.jpg",
-      "published": "Wed, 25 Nov 2026 11:00:00 EST",
-      "sport": "Men's Basketball",
       "source": "goblackbears"
     },
     {
@@ -233,6 +233,24 @@
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/18/alvarez-brown.png",
       "published": "Wed, 18 Nov 2026 16:31:00 EST",
       "sport": "Women's Basketball",
+      "source": "goblackbears"
+    },
+    {
+      "title": "Men's basketball takes down Le Moyne in the opening game of the Lafayette Classic",
+      "url": "https://goblackbears.com/news/2026/11/27/mens-basketball-mens-basketball-takes-down-le-moyne-in-the-opening-game-of-the-lafayette-classic",
+      "summary": "The University of Maine men's basketball program picked up the win in the opening game of the Lafayette Classic over Le Moyne in overtime, 90-86.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/DSC00362.JPG",
+      "published": "Fri, 27 Nov 2026 16:45:00 EST",
+      "sport": "Men's Basketball",
+      "source": "goblackbears"
+    },
+    {
+      "title": "PREVIEW: Men's basketball set to compete in Lafayette Classic",
+      "url": "https://goblackbears.com/news/2026/11/25/mens-basketball-preview-mens-basketball-set-to-compete-in-lafayette-classic",
+      "summary": "The University of Maine men's basketball program is set to compete in the Lafayette Classic from Nov. 27-29. Maine will play three games in the three days as part of the tournament.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/25/LindseyPellett-0928.jpg",
+      "published": "Wed, 25 Nov 2026 11:00:00 EST",
+      "sport": "Men's Basketball",
       "source": "goblackbears"
     },
     {
