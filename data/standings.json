@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T18:44:38.356585+00:00",
+  "last_updated": "2026-12-02T09:45:24.567050+00:00",
   "conferences": {
     "mhockey": {
       "teams": [
@@ -569,28 +569,28 @@
           "school": "Bryant",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "4-5",
+          "overall": "5-5",
           "pct": ".000",
-          "streak": "W1",
-          "is_umaine": false
-        },
-        {
-          "school": "UAlbany",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "4-5",
-          "pct": ".000",
-          "streak": "L3",
+          "streak": "W2",
           "is_umaine": false
         },
         {
           "school": "Maine",
           "conference": "0-0",
           "conference_pct": ".000",
+          "overall": "5-6",
+          "pct": ".000",
+          "streak": "W1",
+          "is_umaine": true
+        },
+        {
+          "school": "UAlbany",
+          "conference": "0-0",
+          "conference_pct": ".000",
           "overall": "4-6",
           "pct": ".000",
-          "streak": "L1",
-          "is_umaine": true
+          "streak": "L4",
+          "is_umaine": false
         },
         {
           "school": "UMBC",

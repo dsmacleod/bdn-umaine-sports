@@ -1,6 +1,15 @@
 {
-  "last_updated": "2026-12-01T18:44:38.356585+00:00",
+  "last_updated": "2026-12-02T09:45:24.567050+00:00",
   "articles": [
+    {
+      "title": "PREVIEW: Black Bears hit the road to take on Michigan State",
+      "url": "https://goblackbears.com/news/2026/12/1/womens-basketball-preview-black-bears-hit-the-road-to-take-on-michigan-state",
+      "summary": "ORONO, Maine -- The University of Maine women's basketball team concludes its three-game road trip when it travels to meet Michigan State on Thursday at 6:30 p.m. in the first meeting between the two schools since 1988.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/Sain_Brown.png",
+      "published": "Tue, 1 Dec 2026 23:43:00 EST",
+      "sport": "Women's Basketball",
+      "source": "goblackbears"
+    },
     {
       "title": "PREVIEW: Women's Hockey returns home to face New Hampshire",
       "url": "https://goblackbears.com/news/2026/12/1/womens-ice-hockey-preview-womens-hockey-returns-home-to-face-new-hampshire",
@@ -83,15 +92,6 @@
       "source": "goblackbears"
     },
     {
-      "title": "Black Bears drop opening game of Daytona Beach Classic to #11 Kentucky",
-      "url": "https://goblackbears.com/news/2026/11/27/womens-basketball-black-bears-drop-opening-game-of-daytona-beach-classic-to-kentucky",
-      "summary": "DAYTONA BEACH, Fla. \u2014\u00a0The University of Maine women's basketball fell to undefeated Kentucky, 74\u201328, Friday at the Daytona Beach Classic.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/gruber-kentucky.png",
-      "published": "Fri, 27 Nov 2026 19:45:00 EST",
-      "sport": "Women's Basketball",
-      "source": "goblackbears"
-    },
-    {
       "title": "PREVIEW: Men's hockey, Cornell set for Saturday showdown at MSG",
       "url": "https://goblackbears.com/news/2026/11/22/mens-ice-hockey-preview-mens-hockey-cornell-set-for-saturday-showdown-at-msg",
       "summary": "Maine takes on the Cornell in the Frozen Apple at Madison Square Garden on Saturday, Nov. 28.",
@@ -166,9 +166,18 @@
     {
       "title": "Woods to miss remainder of 2026-27 season",
       "url": "https://goblackbears.com/news/2026/11/30/womens-basketball-woods-to-miss-remainder-of-2026-27-season",
-      "summary": "ORONO, Maine \u2013 University of Maine head women's basketball coach Amy Vachon has announced that Lala Woods will miss the remainder of the 2026-27 season due to a knee injury suffered on Nov. 22 in a game against Penn.",
+      "summary": "ORONO, Maine \u2013 University of Maine head women's basketball coach Amy Vachon has announced that Lala Woods will miss the remainder of the 2026-27 season due to a knee injury suffered on Nov. 19 in a game against VCU.",
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/12/wood-action-siena.png",
       "published": "Mon, 30 Nov 2026 17:39:00 EST",
+      "sport": "Women's Basketball",
+      "source": "goblackbears"
+    },
+    {
+      "title": "Black Bears drop opening game of Daytona Beach Classic to #11 Kentucky",
+      "url": "https://goblackbears.com/news/2026/11/27/womens-basketball-black-bears-drop-opening-game-of-daytona-beach-classic-to-kentucky",
+      "summary": "DAYTONA BEACH, Fla. \u2014\u00a0The University of Maine women's basketball fell to undefeated Kentucky, 74\u201328, Friday at the Daytona Beach Classic.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/gruber-kentucky.png",
+      "published": "Fri, 27 Nov 2026 19:45:00 EST",
       "sport": "Women's Basketball",
       "source": "goblackbears"
     },
@@ -223,15 +232,6 @@
       "summary": "ORONO, Maine -- University of Maine women's basketball head coach has announced the signing of Hannah Fraser. Fraser, a 6-2 forward, will be eligible to join the Black Bears in the fall of 2027.",
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/19/hannah-fraser-shot.png",
       "published": "Thu, 19 Nov 2026 19:21:00 EST",
-      "sport": "Women's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "PREVIEW: Women's Basketball continues homestand Thursday with VCU",
-      "url": "https://goblackbears.com/news/2026/11/18/preview-womens-basketball-continues-homestand-thursday-with-vcu",
-      "summary": "ORONO, Maine -- The University of Maine women's basketball team continues its four-game homestand on Thursday evening when it plays host to VCU at Skip Chappelle Court with tip-off set for 6 p.m. Tickets remain available and can be purchased by visiting GoBlackBears.com/Tickets.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/18/alvarez-brown.png",
-      "published": "Wed, 18 Nov 2026 16:31:00 EST",
       "sport": "Women's Basketball",
       "source": "goblackbears"
     },
@@ -571,6 +571,16 @@
       "author": "Larry Mahoney"
     },
     {
+      "title": "UMaine\u2019s Morse Arena on schedule; will open next December",
+      "url": "https://www.bangordailynews.com/2026/12/01/sports/college-basketball/umaine-morse-arena-under-construction/",
+      "summary": "The arena will be named after Phillip and Susan Morse, UMaine alums who provided the university with a $10 million naming gift.",
+      "image": "",
+      "published": "Wed, 02 Dec 2026 01:29:41 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
       "title": "UMaine women\u2019s basketball loses leading scorer for season due to knee injury",
       "url": "https://www.bangordailynews.com/2026/11/30/sports/college-basketball/umaine-womens-basketball-lala-woods-knee-injury/",
       "summary": "Lala Woods injured her left knee in an 85-80 overtime win over Virginia Commonwealth University on Nov. 19.",
@@ -736,16 +746,6 @@
       "summary": "But the Black Bears have to replace its top three scorers, Adrianna Smith, Asta Blauenfeldt and Sarah Talon, from last season's team.",
       "image": "",
       "published": "Tue, 29 Sep 2026 16:21:45 +0000",
-      "sport": "College Basketball",
-      "source": "bdn",
-      "author": "Larry Mahoney"
-    },
-    {
-      "title": "2 UMaine women\u2019s basketball graduates sign pro contracts in Europe",
-      "url": "https://www.bangordailynews.com/2026/08/13/sports/college-basketball/umaine-black-bears-womens-basketball-graduates-europe-professional-contracts/",
-      "summary": "They will join nine other former Black Bears currently playing professional basketball across the globe.",
-      "image": "",
-      "published": "Thu, 13 Aug 2026 17:49:42 +0000",
       "sport": "College Basketball",
       "source": "bdn",
       "author": "Larry Mahoney"
