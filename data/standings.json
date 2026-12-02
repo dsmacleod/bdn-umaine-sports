@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T09:45:24.567050+00:00",
+  "last_updated": "2026-12-02T23:56:51.351695+00:00",
   "conferences": {
     "mhockey": {
       "teams": [
@@ -584,21 +584,21 @@
           "is_umaine": true
         },
         {
+          "school": "UMBC",
+          "conference": "0-0",
+          "conference_pct": ".000",
+          "overall": "5-6",
+          "pct": ".000",
+          "streak": "W1",
+          "is_umaine": false
+        },
+        {
           "school": "UAlbany",
           "conference": "0-0",
           "conference_pct": ".000",
           "overall": "4-6",
           "pct": ".000",
           "streak": "L4",
-          "is_umaine": false
-        },
-        {
-          "school": "UMBC",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "4-6",
-          "pct": ".000",
-          "streak": "L2",
           "is_umaine": false
         },
         {
@@ -638,9 +638,9 @@
           "school": "NJIT",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "6-2",
+          "overall": "6-3",
           "pct": ".000",
-          "streak": "W1",
+          "streak": "L1",
           "is_umaine": false
         },
         {
@@ -653,19 +653,19 @@
           "is_umaine": false
         },
         {
-          "school": "Binghamton",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "7-3",
-          "pct": ".000",
-          "streak": "W4",
-          "is_umaine": false
-        },
-        {
           "school": "Vermont",
           "conference": "0-0",
           "conference_pct": ".000",
           "overall": "6-3",
+          "pct": ".000",
+          "streak": "L1",
+          "is_umaine": false
+        },
+        {
+          "school": "Binghamton",
+          "conference": "0-0",
+          "conference_pct": ".000",
+          "overall": "7-4",
           "pct": ".000",
           "streak": "L1",
           "is_umaine": false
