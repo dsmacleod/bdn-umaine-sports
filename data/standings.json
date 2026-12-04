@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T14:07:16.519206+00:00",
+  "last_updated": "2026-12-04T02:54:06.782202+00:00",
   "conferences": {
     "mhockey": {
       "teams": [
@@ -286,24 +286,24 @@
           "school": "Northeastern",
           "rank": 1,
           "conference": {
-            "gp": 10,
-            "pts": 28,
-            "w": 9,
+            "gp": 11,
+            "pts": 31,
+            "w": 10,
             "l": 0,
             "t": 1,
             "ow": 0,
             "ol": 0,
             "sw": 0,
-            "gf": 42,
-            "ga": 16
+            "gf": 51,
+            "ga": 19
           },
           "overall": {
-            "gp": 17,
-            "w": 13,
+            "gp": 18,
+            "w": 14,
             "l": 2,
             "t": 2,
-            "gf": 68,
-            "ga": 27
+            "gf": 77,
+            "ga": 30
           },
           "is_umaine": false
         },
@@ -336,24 +336,24 @@
           "school": "Boston College",
           "rank": 3,
           "conference": {
-            "gp": 10,
+            "gp": 11,
             "pts": 17,
             "w": 5,
-            "l": 5,
+            "l": 6,
             "t": 0,
             "ow": 0,
             "ol": 2,
             "sw": 0,
-            "gf": 25,
-            "ga": 21
+            "gf": 28,
+            "ga": 30
           },
           "overall": {
-            "gp": 16,
+            "gp": 17,
             "w": 8,
-            "l": 8,
+            "l": 9,
             "t": 0,
-            "gf": 53,
-            "ga": 34
+            "gf": 56,
+            "ga": 43
           },
           "is_umaine": false
         },
@@ -539,6 +539,15 @@
       "notes": "",
       "teams": [
         {
+          "school": "Binghamton",
+          "conference": "0-0",
+          "conference_pct": ".000",
+          "overall": "6-4",
+          "pct": ".000",
+          "streak": "W1",
+          "is_umaine": false
+        },
+        {
           "school": "New Hampshire",
           "conference": "0-0",
           "conference_pct": ".000",
@@ -554,15 +563,6 @@
           "overall": "6-4",
           "pct": ".000",
           "streak": "L2",
-          "is_umaine": false
-        },
-        {
-          "school": "Binghamton",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "5-4",
-          "pct": ".000",
-          "streak": "L1",
           "is_umaine": false
         },
         {
@@ -605,9 +605,9 @@
           "school": "Vermont",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "3-7",
+          "overall": "3-8",
           "pct": ".000",
-          "streak": "L4",
+          "streak": "L5",
           "is_umaine": false
         },
         {
@@ -662,19 +662,19 @@
           "is_umaine": false
         },
         {
-          "school": "Vermont",
+          "school": "New Hampshire",
           "conference": "0-0",
           "conference_pct": ".000",
           "overall": "6-4",
           "pct": ".000",
-          "streak": "L2",
+          "streak": "W1",
           "is_umaine": false
         },
         {
-          "school": "New Hampshire",
+          "school": "Vermont",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "5-4",
+          "overall": "6-4",
           "pct": ".000",
           "streak": "L2",
           "is_umaine": false
@@ -692,9 +692,9 @@
           "school": "UMBC",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "5-4",
+          "overall": "5-5",
           "pct": ".000",
-          "streak": "L1",
+          "streak": "L2",
           "is_umaine": false
         },
         {
