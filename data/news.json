@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-12-05T10:16:54.454072+00:00",
+  "last_updated": "2026-12-05T19:40:29.684067+00:00",
   "articles": [
+    {
+      "title": "Men's Swim & Dive concludes day one of Maine Collegiate Invitational",
+      "url": "https://goblackbears.com/news/2026/12/5/mens-swimming-and-diving-mens-swim-dive-concludes-day-one-of-maine-collegiate-invitational",
+      "summary": "Jackson White and Henry Schattle earned runner-up finishes to lead the University of Maine men's swimming team in Friday's opening session of the Maine Collegiate Invite. White placed second in the 50-yard butterfly with a time of 22.51 seconds, while Schattle took second in the 500 freestyle in 4:41.90",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/Milner-action.png",
+      "published": "Sat, 5 Dec 2026 06:54:00 EST",
+      "sport": "Men's Swimming and Diving",
+      "source": "goblackbears"
+    },
+    {
+      "title": "Abbadi-MacIntosh sets 1m dive school-record on day one of Maine Collegiate Invitational",
+      "url": "https://goblackbears.com/news/2026/12/5/womens-swimming-and-diving-abbadi-macintosh-sets-1m-dive-school-record-on-day-one-of-maine-collegiate-invitational",
+      "summary": "WATERVILLE, Maine \u2014 Esme Abbadi-MacIntosh bested the field with a school record score of 282.45 on the 1m board to lead Maine on day one of the Maine Collegiate Invitational. After one day of competition, Maine sits in second place with 398 points.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/20/Abbadi-MacIntosh_2_-dive.png",
+      "published": "Sat, 5 Dec 2026 06:49:00 EST",
+      "sport": "Women's Swimming and Diving",
+      "source": "goblackbears"
+    },
     {
       "title": "Wildcats get past Black Bears in Border Battle",
       "url": "https://goblackbears.com/news/2026/12/4/mens-ice-hockey-wildcats-get-past-black-bears-in-border-battle",
@@ -11,9 +29,9 @@
       "source": "goblackbears"
     },
     {
-      "title": "Maine blanked by New Hampshire",
+      "title": "Maine blanked by New Hampshire in front of record setting attendance",
       "url": "https://goblackbears.com/news/2026/12/4/womens-ice-hockey-maine-blanked-by-new-hampshire",
-      "summary": "The University of Maine women's hockey program fell to New Hampshire 7-0 at Alfond Arena, on Friday night.",
+      "summary": "ORONO, Maine -- The University of Maine women's hockey program fell to New Hampshire 7-0 at Alfond Arena, on Friday night in front of a new Hockey East regular season on campus record attendance of 4,315.",
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/DSC06880.jpg",
       "published": "Fri, 4 Dec 2026 20:40:00 EST",
       "sport": "Women's Ice Hockey",
@@ -71,24 +89,6 @@
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/16/IMG_1930.jpg",
       "published": "Tue, 1 Dec 2026 09:20:00 EST",
       "sport": "Women's Ice Hockey",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Honor your UMaine Heros Today on Giving Tuesday",
-      "url": "https://goblackbears.com/news/2026/12/1/athletic-development-honor-your-umaine-heros-today-on-giving-tuesday",
-      "summary": "On this Giving Tuesday, let's celebrate our UMaine Heroes and show them just how much they mean to us. Who will you honor?",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/Hero_Logo_-_Classic_Dark_Blue-1920.png",
-      "published": "Tue, 1 Dec 2026 01:00:00 EST",
-      "sport": "Athletic Development",
-      "source": "goblackbears"
-    },
-    {
-      "title": "PREVIEW: Men's basketball hosts UMA on Tuesday Night",
-      "url": "https://goblackbears.com/news/2026/11/30/mens-basketball-mens-basketball-hosts-uma-on-tuesday-night",
-      "summary": "The University of Maine men's basketball program is set to host UMA on Tuesday night.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/DSC00427__1_.jpg",
-      "published": "Mon, 30 Nov 2026 14:00:00 EST",
-      "sport": "Men's Basketball",
       "source": "goblackbears"
     },
     {
@@ -245,6 +245,15 @@
       "source": "goblackbears"
     },
     {
+      "title": "PREVIEW: Men's basketball hosts UMA on Tuesday Night",
+      "url": "https://goblackbears.com/news/2026/11/30/mens-basketball-mens-basketball-hosts-uma-on-tuesday-night",
+      "summary": "The University of Maine men's basketball program is set to host UMA on Tuesday night.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/DSC00427__1_.jpg",
+      "published": "Mon, 30 Nov 2026 14:00:00 EST",
+      "sport": "Men's Basketball",
+      "source": "goblackbears"
+    },
+    {
       "title": "Franz named America East Rookie of the Week",
       "url": "https://goblackbears.com/news/2026/11/30/mens-basketball-franz-named-america-east-rookie-of-the-week",
       "summary": "The America East Conference announced on Monday afternoon that Hudson Franz of the men's basketball program was named the Rookie of the Week in the conference.",
@@ -387,6 +396,16 @@
       "published": "Thu, 29 Oct 2026 15:53:00 EST",
       "sport": "Football",
       "source": "goblackbears"
+    },
+    {
+      "title": "UNH women\u2019s hockey humbles UMaine in front of Hockey East record crowd",
+      "url": "https://www.bangordailynews.com/2026/12/05/sports/college-ice-hockey/unh-womens-hockey-humbles-umaine/",
+      "summary": "UMaine and UNH women\u2019s ice hockey teams set a Hockey East attendance record Friday, with 4,315 fans turning out for their game in Orono.",
+      "image": "",
+      "published": "Sat, 05 Dec 2026 17:16:28 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
     },
     {
       "title": "UNH hands UMaine hockey its 4th straight loss",
@@ -574,16 +593,6 @@
       "summary": "Romeo died on Oct. 24 of complications from a stroke he suffered on Oct. 15.",
       "image": "",
       "published": "Mon, 02 Nov 2026 19:45:21 +0000",
-      "sport": "College Ice Hockey",
-      "source": "bdn",
-      "author": "Larry Mahoney"
-    },
-    {
-      "title": "BU men\u2019s hockey rallies with 3 unanswered goals to beat UMaine in OT",
-      "url": "https://www.bangordailynews.com/2026/11/01/sports/college-ice-hockey/boston-university-hockey-beat-umaine-saturday/",
-      "summary": "Boston University extended its home winning streak over the Black Bears to 10 games after defeating UMaine on Saturday night.",
-      "image": "",
-      "published": "Sun, 01 Nov 2026 11:31:10 +0000",
       "sport": "College Ice Hockey",
       "source": "bdn",
       "author": "Larry Mahoney"
