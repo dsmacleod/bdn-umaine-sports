@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-12-04T20:04:24.708093+00:00",
+  "last_updated": "2026-12-05T10:16:54.454072+00:00",
   "articles": [
+    {
+      "title": "Wildcats get past Black Bears in Border Battle",
+      "url": "https://goblackbears.com/news/2026/12/4/mens-ice-hockey-wildcats-get-past-black-bears-in-border-battle",
+      "summary": "Owen Fowler and Rowan Calvert scored for Maine in the 4-2 loss.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/_PEV1193.jpg",
+      "published": "Fri, 4 Dec 2026 22:02:00 EST",
+      "sport": "Men's Ice Hockey",
+      "source": "goblackbears"
+    },
+    {
+      "title": "Maine blanked by New Hampshire",
+      "url": "https://goblackbears.com/news/2026/12/4/womens-ice-hockey-maine-blanked-by-new-hampshire",
+      "summary": "The University of Maine women's hockey program fell to New Hampshire 7-0 at Alfond Arena, on Friday night.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/DSC06880.jpg",
+      "published": "Fri, 4 Dec 2026 20:40:00 EST",
+      "sport": "Women's Ice Hockey",
+      "source": "goblackbears"
+    },
     {
       "title": "PREVIEW: Men's basketball hosts Stony Brook on Saturday afternoon",
       "url": "https://goblackbears.com/news/2026/12/4/mens-basketball-preview-mens-basketball-hosts-stony-brook-on-saturday-afternoon",
@@ -70,24 +88,6 @@
       "summary": "The University of Maine men's basketball program is set to host UMA on Tuesday night.",
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/DSC00427__1_.jpg",
       "published": "Mon, 30 Nov 2026 14:00:00 EST",
-      "sport": "Men's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Franz named America East Rookie of the Week",
-      "url": "https://goblackbears.com/news/2026/11/30/mens-basketball-franz-named-america-east-rookie-of-the-week",
-      "summary": "The America East Conference announced on Monday afternoon that Hudson Franz of the men's basketball program was named the Rookie of the Week in the conference.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/DSC00088.JPG",
-      "published": "Mon, 30 Nov 2026 13:00:00 EST",
-      "sport": "Men's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Men's basketball falls in tournament finale against Niagara",
-      "url": "https://goblackbears.com/news/2026/11/29/mens-basketball-mens-basketball-falls-in-tournament-finale-against-niagara",
-      "summary": "The University of Maine men's basketball program was defeated by Niagara on the final day of the Lafayette Classic, 89-80. Maine went 2-1 in the tournament.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/562A9641.jpg",
-      "published": "Sun, 29 Nov 2026 14:12:00 EST",
       "sport": "Men's Basketball",
       "source": "goblackbears"
     },
@@ -173,15 +173,6 @@
       "source": "goblackbears"
     },
     {
-      "title": "Boija, Black Bears battle to scoreless tie at #20/18 Vermont",
-      "url": "https://goblackbears.com/news/2026/11/13/mens-ice-hockey-boija-black-bears-battle-to-scoreless-tie-at-20-18-vermont",
-      "summary": "Boija made 20 saves for the shutout.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/13/_PEV9876.jpg",
-      "published": "Fri, 13 Nov 2026 23:03:00 EST",
-      "sport": "Men's Ice Hockey",
-      "source": "goblackbears"
-    },
-    {
       "title": "Woods to miss remainder of 2026-27 season",
       "url": "https://goblackbears.com/news/2026/11/30/womens-basketball-woods-to-miss-remainder-of-2026-27-season",
       "summary": "ORONO, Maine \u2013 University of Maine head women's basketball coach Amy Vachon has announced that Lala Woods will miss the remainder of the 2026-27 season due to a knee injury suffered on Nov. 19 in a game against VCU.",
@@ -251,6 +242,24 @@
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/19/sain-quinnipiac.png",
       "published": "Thu, 19 Nov 2026 21:06:00 EST",
       "sport": "Women's Basketball",
+      "source": "goblackbears"
+    },
+    {
+      "title": "Franz named America East Rookie of the Week",
+      "url": "https://goblackbears.com/news/2026/11/30/mens-basketball-franz-named-america-east-rookie-of-the-week",
+      "summary": "The America East Conference announced on Monday afternoon that Hudson Franz of the men's basketball program was named the Rookie of the Week in the conference.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/DSC00088.JPG",
+      "published": "Mon, 30 Nov 2026 13:00:00 EST",
+      "sport": "Men's Basketball",
+      "source": "goblackbears"
+    },
+    {
+      "title": "Men's basketball falls in tournament finale against Niagara",
+      "url": "https://goblackbears.com/news/2026/11/29/mens-basketball-mens-basketball-falls-in-tournament-finale-against-niagara",
+      "summary": "The University of Maine men's basketball program was defeated by Niagara on the final day of the Lafayette Classic, 89-80. Maine went 2-1 in the tournament.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/562A9641.jpg",
+      "published": "Sun, 29 Nov 2026 14:12:00 EST",
+      "sport": "Men's Basketball",
       "source": "goblackbears"
     },
     {
@@ -378,6 +387,16 @@
       "published": "Thu, 29 Oct 2026 15:53:00 EST",
       "sport": "Football",
       "source": "goblackbears"
+    },
+    {
+      "title": "UNH hands UMaine hockey its 4th straight loss",
+      "url": "https://www.bangordailynews.com/2026/12/04/sports/college-ice-hockey/unh-beats-umaine-hockey-4th-loss/",
+      "summary": "The teams will play again Saturday night at 7 p.m.",
+      "image": "",
+      "published": "Sat, 05 Dec 2026 02:57:22 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
     },
     {
       "title": "Slumping UMaine men\u2019s hockey desperate to turn things around against rival New Hampshire",
@@ -565,16 +584,6 @@
       "summary": "Boston University extended its home winning streak over the Black Bears to 10 games after defeating UMaine on Saturday night.",
       "image": "",
       "published": "Sun, 01 Nov 2026 11:31:10 +0000",
-      "sport": "College Ice Hockey",
-      "source": "bdn",
-      "author": "Larry Mahoney"
-    },
-    {
-      "title": "BU hockey scores three goals in first 1:31, breezes to easy 7-2 win over UMaine",
-      "url": "https://www.bangordailynews.com/2026/10/30/sports/college-ice-hockey/boston-university-hockey-beats-umaine/",
-      "summary": "The teams will play again Saturday at 6 p.m.",
-      "image": "",
-      "published": "Sat, 31 Oct 2026 01:44:21 +0000",
       "sport": "College Ice Hockey",
       "source": "bdn",
       "author": "Larry Mahoney"
