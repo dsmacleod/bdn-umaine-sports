@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T19:40:07.655614+00:00",
+  "last_updated": "2026-12-07T11:03:02.144419+00:00",
   "conferences": {
     "mhockey": {
       "teams": [
@@ -665,9 +665,9 @@
           "school": "New Hampshire",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "6-4",
+          "overall": "7-4",
           "pct": ".000",
-          "streak": "W1",
+          "streak": "W2",
           "is_umaine": false
         },
         {
@@ -689,6 +689,15 @@
           "is_umaine": false
         },
         {
+          "school": "Maine",
+          "conference": "0-0",
+          "conference_pct": ".000",
+          "overall": "5-5",
+          "pct": ".000",
+          "streak": "W1",
+          "is_umaine": true
+        },
+        {
           "school": "UMBC",
           "conference": "0-0",
           "conference_pct": ".000",
@@ -696,15 +705,6 @@
           "pct": ".000",
           "streak": "L2",
           "is_umaine": false
-        },
-        {
-          "school": "Maine",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "4-5",
-          "pct": ".000",
-          "streak": "L4",
-          "is_umaine": true
         }
       ]
     },
