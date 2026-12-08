@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T00:57:43.967799+00:00",
+  "last_updated": "2026-12-08T12:52:40.929332+00:00",
   "conferences": {
     "mhockey": {
       "teams": [
@@ -614,9 +614,9 @@
           "school": "NJIT",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "2-9",
+          "overall": "2-10",
           "pct": ".000",
-          "streak": "W1",
+          "streak": "L1",
           "is_umaine": false
         }
       ]
@@ -689,6 +689,15 @@
           "is_umaine": false
         },
         {
+          "school": "UMBC",
+          "conference": "0-0",
+          "conference_pct": ".000",
+          "overall": "6-5",
+          "pct": ".000",
+          "streak": "W1",
+          "is_umaine": false
+        },
+        {
           "school": "Maine",
           "conference": "0-0",
           "conference_pct": ".000",
@@ -696,15 +705,6 @@
           "pct": ".000",
           "streak": "W1",
           "is_umaine": true
-        },
-        {
-          "school": "UMBC",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "5-5",
-          "pct": ".000",
-          "streak": "L2",
-          "is_umaine": false
         }
       ]
     },
