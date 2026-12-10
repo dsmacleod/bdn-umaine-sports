@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T14:21:43.662984+00:00",
+  "last_updated": "2026-12-10T01:57:20.285833+00:00",
   "conferences": {
     "mhockey": {
       "teams": [
@@ -423,12 +423,12 @@
             "ga": 36
           },
           "overall": {
-            "gp": 18,
+            "gp": 19,
             "w": 4,
-            "l": 11,
+            "l": 12,
             "t": 3,
-            "gf": 28,
-            "ga": 54
+            "gf": 30,
+            "ga": 57
           },
           "is_umaine": false
         },
@@ -560,9 +560,9 @@
           "school": "UMass Lowell",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "6-5",
+          "overall": "7-5",
           "pct": ".000",
-          "streak": "L3",
+          "streak": "W1",
           "is_umaine": false
         },
         {
@@ -656,9 +656,18 @@
           "school": "New Hampshire",
           "conference": "0-0",
           "conference_pct": ".000",
+          "overall": "8-4",
+          "pct": ".000",
+          "streak": "W3",
+          "is_umaine": false
+        },
+        {
+          "school": "UMass Lowell",
+          "conference": "0-0",
+          "conference_pct": ".000",
           "overall": "7-4",
           "pct": ".000",
-          "streak": "W2",
+          "streak": "W5",
           "is_umaine": false
         },
         {
@@ -668,15 +677,6 @@
           "overall": "8-5",
           "pct": ".000",
           "streak": "L1",
-          "is_umaine": false
-        },
-        {
-          "school": "UMass Lowell",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "6-4",
-          "pct": ".000",
-          "streak": "W4",
           "is_umaine": false
         },
         {
@@ -701,9 +701,9 @@
           "school": "Maine",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "5-5",
+          "overall": "5-6",
           "pct": ".000",
-          "streak": "W1",
+          "streak": "L1",
           "is_umaine": true
         }
       ]
