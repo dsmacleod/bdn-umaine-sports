@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T17:43:01.313931+00:00",
+  "last_updated": "2026-12-12T04:46:36.059358+00:00",
   "conferences": {
     "mhockey": {
       "teams": [
@@ -7,24 +7,24 @@
           "school": "Providence",
           "rank": 1,
           "conference": {
-            "gp": 9,
-            "pts": 24,
-            "w": 8,
+            "gp": 10,
+            "pts": 26,
+            "w": 9,
             "l": 1,
             "t": 0,
-            "ow": 0,
+            "ow": 1,
             "ol": 0,
             "sw": 0,
-            "gf": 48,
-            "ga": 17
+            "gf": 50,
+            "ga": 18
           },
           "overall": {
-            "gp": 15,
-            "w": 13,
+            "gp": 16,
+            "w": 14,
             "l": 2,
             "t": 0,
-            "gf": 69,
-            "ga": 28
+            "gf": 71,
+            "ga": 29
           },
           "is_umaine": false
         },
@@ -79,52 +79,52 @@
           "is_umaine": false
         },
         {
-          "school": "Boston University",
+          "school": "New Hampshire",
           "rank": 4,
           "conference": {
-            "gp": 8,
-            "pts": 14,
-            "w": 5,
-            "l": 3,
-            "t": 0,
-            "ow": 2,
-            "ol": 1,
+            "gp": 10,
+            "pts": 15,
+            "w": 4,
+            "l": 5,
+            "t": 1,
+            "ow": 1,
+            "ol": 3,
             "sw": 0,
-            "gf": 31,
-            "ga": 22
+            "gf": 28,
+            "ga": 25
           },
           "overall": {
             "gp": 18,
             "w": 9,
             "l": 8,
             "t": 1,
-            "gf": 62,
-            "ga": 53
+            "gf": 48,
+            "ga": 49
           },
           "is_umaine": false
         },
         {
-          "school": "New Hampshire",
-          "rank": null,
+          "school": "Boston University",
+          "rank": 5,
           "conference": {
             "gp": 9,
             "pts": 14,
-            "w": 4,
+            "w": 5,
             "l": 4,
-            "t": 1,
-            "ow": 1,
-            "ol": 2,
+            "t": 0,
+            "ow": 2,
+            "ol": 1,
             "sw": 0,
-            "gf": 27,
-            "ga": 23
+            "gf": 32,
+            "ga": 26
           },
           "overall": {
-            "gp": 17,
+            "gp": 19,
             "w": 9,
-            "l": 7,
+            "l": 9,
             "t": 1,
-            "gf": 47,
-            "ga": 47
+            "gf": 63,
+            "ga": 57
           },
           "is_umaine": false
         },
@@ -132,30 +132,80 @@
           "school": "Massachusetts",
           "rank": 6,
           "conference": {
-            "gp": 9,
+            "gp": 10,
             "pts": 12,
             "w": 4,
-            "l": 5,
+            "l": 6,
             "t": 0,
             "ow": 0,
             "ol": 0,
             "sw": 0,
-            "gf": 21,
-            "ga": 27
+            "gf": 24,
+            "ga": 32
+          },
+          "overall": {
+            "gp": 18,
+            "w": 7,
+            "l": 10,
+            "t": 1,
+            "gf": 43,
+            "ga": 54
+          },
+          "is_umaine": false
+        },
+        {
+          "school": "Merrimack",
+          "rank": null,
+          "conference": {
+            "gp": 8,
+            "pts": 12,
+            "w": 3,
+            "l": 3,
+            "t": 2,
+            "ow": 0,
+            "ol": 0,
+            "sw": 1,
+            "gf": 27,
+            "ga": 32
           },
           "overall": {
             "gp": 17,
-            "w": 7,
-            "l": 9,
+            "w": 11,
+            "l": 4,
+            "t": 2,
+            "gf": 73,
+            "ga": 53
+          },
+          "is_umaine": false
+        },
+        {
+          "school": "Northeastern",
+          "rank": 8,
+          "conference": {
+            "gp": 8,
+            "pts": 11,
+            "w": 4,
+            "l": 4,
+            "t": 0,
+            "ow": 2,
+            "ol": 1,
+            "sw": 0,
+            "gf": 22,
+            "ga": 22
+          },
+          "overall": {
+            "gp": 15,
+            "w": 9,
+            "l": 5,
             "t": 1,
-            "gf": 40,
-            "ga": 49
+            "gf": 51,
+            "ga": 36
           },
           "is_umaine": false
         },
         {
           "school": "UConn",
-          "rank": 7,
+          "rank": null,
           "conference": {
             "gp": 10,
             "pts": 11,
@@ -169,111 +219,61 @@
             "ga": 48
           },
           "overall": {
-            "gp": 16,
+            "gp": 17,
             "w": 6,
-            "l": 9,
+            "l": 10,
             "t": 1,
-            "gf": 47,
-            "ga": 65
+            "gf": 51,
+            "ga": 70
           },
           "is_umaine": false
         },
         {
           "school": "Maine",
-          "rank": 8,
+          "rank": 10,
           "conference": {
-            "gp": 10,
+            "gp": 11,
             "pts": 10,
             "w": 3,
-            "l": 6,
+            "l": 7,
             "t": 1,
             "ow": 1,
             "ol": 1,
             "sw": 0,
             "gf": 17,
-            "ga": 26
+            "ga": 28
           },
           "overall": {
-            "gp": 17,
+            "gp": 18,
             "w": 7,
-            "l": 9,
+            "l": 10,
             "t": 1,
             "gf": 37,
-            "ga": 38
+            "ga": 40
           },
           "is_umaine": true
-        },
-        {
-          "school": "Merrimack",
-          "rank": 9,
-          "conference": {
-            "gp": 7,
-            "pts": 9,
-            "w": 2,
-            "l": 3,
-            "t": 2,
-            "ow": 0,
-            "ol": 0,
-            "sw": 1,
-            "gf": 22,
-            "ga": 29
-          },
-          "overall": {
-            "gp": 16,
-            "w": 10,
-            "l": 4,
-            "t": 2,
-            "gf": 68,
-            "ga": 50
-          },
-          "is_umaine": false
-        },
-        {
-          "school": "Northeastern",
-          "rank": 10,
-          "conference": {
-            "gp": 7,
-            "pts": 8,
-            "w": 3,
-            "l": 4,
-            "t": 0,
-            "ow": 2,
-            "ol": 1,
-            "sw": 0,
-            "gf": 18,
-            "ga": 21
-          },
-          "overall": {
-            "gp": 14,
-            "w": 8,
-            "l": 5,
-            "t": 1,
-            "gf": 47,
-            "ga": 35
-          },
-          "is_umaine": false
         },
         {
           "school": "UMass Lowell",
           "rank": 11,
           "conference": {
-            "gp": 8,
-            "pts": 2,
-            "w": 0,
+            "gp": 9,
+            "pts": 5,
+            "w": 1,
             "l": 8,
             "t": 0,
             "ow": 0,
             "ol": 2,
             "sw": 0,
-            "gf": 11,
+            "gf": 13,
             "ga": 34
           },
           "overall": {
-            "gp": 16,
-            "w": 4,
+            "gp": 17,
+            "w": 5,
             "l": 12,
             "t": 0,
-            "gf": 38,
+            "gf": 40,
             "ga": 60
           },
           "is_umaine": false
@@ -473,12 +473,12 @@
             "ga": 25
           },
           "overall": {
-            "gp": 18,
-            "w": 7,
+            "gp": 19,
+            "w": 8,
             "l": 9,
             "t": 2,
-            "gf": 40,
-            "ga": 38
+            "gf": 45,
+            "ga": 40
           },
           "is_umaine": false
         },

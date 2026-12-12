@@ -1,6 +1,33 @@
 {
-  "last_updated": "2026-12-11T17:43:01.313931+00:00",
+  "last_updated": "2026-12-12T04:46:36.059358+00:00",
   "articles": [
+    {
+      "title": "River Hawks blank Black Bears in Hockey East action",
+      "url": "https://goblackbears.com/news/2026/12/11/mens-ice-hockey-river-hawks-blank-black-bears-in-hockey-east-action",
+      "summary": "Maine fell on the road, 2-0.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/_PEV2178.jpg",
+      "published": "Fri, 11 Dec 2026 22:09:00 EST",
+      "sport": "Men's Ice Hockey",
+      "source": "goblackbears"
+    },
+    {
+      "title": "Walters sets school record in sweep of the Black Bear Invitational",
+      "url": "https://goblackbears.com/news/2026/12/11/womens-track-and-field-walters-sets-school-record-in-sweep-of-the-black-bear-invitational",
+      "summary": "The University of Maine women's track and field program captured victories in all 13 events, highlighted by a school-record performance from Meredith Walters, at the Black Bear Invitational on Friday at the New Balance Field House.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/40046801-E92F-4BBE-BFA4-9DE708DA289C.JPG",
+      "published": "Fri, 11 Dec 2026 21:21:00 EST",
+      "sport": "Women's Track and Field",
+      "source": "goblackbears"
+    },
+    {
+      "title": "Colson, Rush set school records in Black Bear invitational",
+      "url": "https://goblackbears.com/news/2026/12/11/mens-track-and-field-colson-rush-set-school-records-in-black-bear-invitational",
+      "summary": "The University of Maine men's track and field program captured nine event victories and set two school records at the Black Bear Invitational on Friday at the New Balance Field House.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/BF7EDABD-0600-4B42-BF8B-7FC36861ADDA_u9BqE.JPG",
+      "published": "Fri, 11 Dec 2026 21:07:00 EST",
+      "sport": "Men's Track and Field",
+      "source": "goblackbears"
+    },
     {
       "title": "PREVIEW: Men's basketball hosts Boston University on Saturday afternoon",
       "url": "https://goblackbears.com/news/2026/12/11/mens-basketball-preview-mens-basketball-hosts-boston-university-on-saturday-afternoon",
@@ -62,33 +89,6 @@
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/20/Abbadi-MacIntosh_2_-dive.png",
       "published": "Tue, 8 Dec 2026 13:00:00 EST",
       "sport": "Women's Swimming and Diving",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Walters and Briggs tabbed with America East awards",
-      "url": "https://goblackbears.com/news/2026/12/8/womens-track-and-field-walters-and-briggs-tabbed-with-america-east-awards",
-      "summary": "Meredith Walters and Elyannah Briggs of the University of Maine women's track and field program have both been named America East weekly award winners, the conference announced on Tuesday.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/9/15/Screenshot_2026-09-15_at_11.08.13_AM.png",
-      "published": "Tue, 8 Dec 2026 11:00:00 EST",
-      "sport": "Women's Track and Field",
-      "source": "goblackbears"
-    },
-    {
-      "title": "PREVIEW: Women's Basketball returns to Portland Wednesday night",
-      "url": "https://goblackbears.com/news/2026/12/8/preview-womens-basketball-returns-to-portland-wednesday-night",
-      "summary": "ORONO, Maine -- The University of Maine women's basketball team returns to Portland when it hosts Fairfield on Wednesday at 6 p.m. at the Portland Expo.\u00a0Tickets remain available and can be purchased by visiting GoBlackBears.com/tickets.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/fitzpatrick-key-bank.png",
-      "published": "Tue, 8 Dec 2026 10:17:00 EST",
-      "sport": "Women's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "PREVIEW: Men's basketball heads to DePaul on Tuesday night",
-      "url": "https://goblackbears.com/news/2026/12/7/mens-basketball-preview-mens-basketball-heads-to-depaul-on-tuesday-night",
-      "summary": "The University of Maine men's basketball program heads to DePaul on Tuesday night.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/DSC00221__1_.jpg",
-      "published": "Mon, 7 Dec 2026 13:00:00 EST",
-      "sport": "Men's Basketball",
       "source": "goblackbears"
     },
     {
@@ -173,12 +173,12 @@
       "source": "goblackbears"
     },
     {
-      "title": "PREVIEW: Men's hockey hosts Boston College in Hockey East action",
-      "url": "https://goblackbears.com/news/2026/11/17/mens-ice-hockey-preview-mens-hockey-hosts-boston-college-in-hockey-east-action",
-      "summary": "Maine will host BC on Friday and Saturday at Alfond Arena.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/14/IMG_0551.jpg",
-      "published": "Tue, 17 Nov 2026 15:15:00 EST",
-      "sport": "Men's Ice Hockey",
+      "title": "PREVIEW: Women's Basketball returns to Portland Wednesday night",
+      "url": "https://goblackbears.com/news/2026/12/8/preview-womens-basketball-returns-to-portland-wednesday-night",
+      "summary": "ORONO, Maine -- The University of Maine women's basketball team returns to Portland when it hosts Fairfield on Wednesday at 6 p.m. at the Portland Expo.\u00a0Tickets remain available and can be purchased by visiting GoBlackBears.com/tickets.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/fitzpatrick-key-bank.png",
+      "published": "Tue, 8 Dec 2026 10:17:00 EST",
+      "sport": "Women's Basketball",
       "source": "goblackbears"
     },
     {
@@ -251,6 +251,15 @@
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/gruber-oregon.png",
       "published": "Tue, 24 Nov 2026 23:14:00 EST",
       "sport": "Women's Basketball",
+      "source": "goblackbears"
+    },
+    {
+      "title": "PREVIEW: Men's basketball heads to DePaul on Tuesday night",
+      "url": "https://goblackbears.com/news/2026/12/7/mens-basketball-preview-mens-basketball-heads-to-depaul-on-tuesday-night",
+      "summary": "The University of Maine men's basketball program heads to DePaul on Tuesday night.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/DSC00221__1_.jpg",
+      "published": "Mon, 7 Dec 2026 13:00:00 EST",
+      "sport": "Men's Basketball",
       "source": "goblackbears"
     },
     {
@@ -405,6 +414,16 @@
       "published": "Thu, 29 Oct 2026 15:53:00 EST",
       "sport": "Football",
       "source": "goblackbears"
+    },
+    {
+      "title": "UMass Lowell 3rd-string goalie shuts out UMaine hockey team",
+      "url": "https://www.bangordailynews.com/2026/12/11/sports/college-ice-hockey/umass-lowell-shuts-out-umaine-hockey/",
+      "summary": "UMaine fell to 7-10-1 and has now lost five of its last six games.",
+      "image": "",
+      "published": "Sat, 12 Dec 2026 03:11:00 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
     },
     {
       "title": "UMaine hockey\u2019s Sam Alfano loving life in Orono after spending a year at Arizona State",
@@ -592,16 +611,6 @@
       "summary": "The Black Bears broke a three-game losing streak to win 2-0 over the 19th-ranked Minutemen on Saturday.",
       "image": "",
       "published": "Sun, 08 Nov 2026 16:33:28 +0000",
-      "sport": "College Ice Hockey",
-      "source": "bdn",
-      "author": "Larry Mahoney"
-    },
-    {
-      "title": "UMass hockey edges UMaine",
-      "url": "https://www.bangordailynews.com/2026/11/06/sports/college-ice-hockey/umass-hockey-edges-umaine/",
-      "summary": "The teams will play again Saturday at 7 p.m.",
-      "image": "",
-      "published": "Sat, 07 Nov 2026 02:45:19 +0000",
       "sport": "College Ice Hockey",
       "source": "bdn",
       "author": "Larry Mahoney"
