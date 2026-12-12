@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-12-12T04:46:36.059358+00:00",
+  "last_updated": "2026-12-12T16:35:14.137750+00:00",
   "articles": [
+    {
+      "title": "PREVIEW: Women's Basketball to meet Rhode Island",
+      "url": "https://goblackbears.com/news/2026/12/12/preview-womens-basketball-to-meet-rhode-island",
+      "summary": "ORONO, Maine -- The University of Maine women's basketball team returns to the road when it travels to take on Rhode Island on Sunday, Dec. 13 at 1 p.m.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/Streams-Brown.png",
+      "published": "Sat, 12 Dec 2026 10:57:00 EST",
+      "sport": "Women's Basketball",
+      "source": "goblackbears"
+    },
+    {
+      "title": "Skate with the Bears returns Dec. 19",
+      "url": "https://goblackbears.com/news/2026/12/12/mens-ice-hockey-skate-with-the-bears-returns-dec-19",
+      "summary": "Skate with the Bears returns Dec. 19 after the Army game.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/IMG_4641.jpg",
+      "published": "Sat, 12 Dec 2026 10:00:00 EST",
+      "sport": "Men's Ice Hockey",
+      "source": "goblackbears"
+    },
     {
       "title": "River Hawks blank Black Bears in Hockey East action",
       "url": "https://goblackbears.com/news/2026/12/11/mens-ice-hockey-river-hawks-blank-black-bears-in-hockey-east-action",
@@ -71,24 +89,6 @@
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/562A8480.jpg",
       "published": "Tue, 8 Dec 2026 14:00:00 EST",
       "sport": "Women's Soccer",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Miller named America East Diver of the Week",
-      "url": "https://goblackbears.com/news/2026/12/8/mens-swimming-and-diving-miller-named-america-east-diver-of-the-week",
-      "summary": "Gray Miller of the University of Maine men's swimming and diving program has been named the America East men's diver of the week, the conference announced on Tuesday afternoon.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/1/23/Miller_1__j0R4J.jpg",
-      "published": "Tue, 8 Dec 2026 13:00:00 EST",
-      "sport": "Men's Swimming and Diving",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Abbadi-Macintosh wins America East Diver of the Week",
-      "url": "https://goblackbears.com/news/2026/12/8/womens-swimming-and-diving-abbadi-macintosh-wins-america-east-diver-of-the-week",
-      "summary": "Esme Abbadi-Macintosh\u00a0of the University of Maine women's swimming and diving program was named the America East female diver of the week, the conference announced on Tuesday afternoon.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/20/Abbadi-MacIntosh_2_-dive.png",
-      "published": "Tue, 8 Dec 2026 13:00:00 EST",
-      "sport": "Women's Swimming and Diving",
       "source": "goblackbears"
     },
     {
@@ -164,15 +164,6 @@
       "source": "goblackbears"
     },
     {
-      "title": "Eagles blank men's hockey in conference action",
-      "url": "https://goblackbears.com/news/2026/11/20/mens-ice-hockey-eagles-blank-mens-hockey-in-conference-action",
-      "summary": "Max Scott had a game-high 13 face-off wins.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/20/LindseyPellett-5238.jpg",
-      "published": "Fri, 20 Nov 2026 23:27:00 EST",
-      "sport": "Men's Ice Hockey",
-      "source": "goblackbears"
-    },
-    {
       "title": "PREVIEW: Women's Basketball returns to Portland Wednesday night",
       "url": "https://goblackbears.com/news/2026/12/8/preview-womens-basketball-returns-to-portland-wednesday-night",
       "summary": "ORONO, Maine -- The University of Maine women's basketball team returns to Portland when it hosts Fairfield on Wednesday at 6 p.m. at the Portland Expo.\u00a0Tickets remain available and can be purchased by visiting GoBlackBears.com/tickets.",
@@ -241,15 +232,6 @@
       "summary": "DAYTONA BEACH, Fla. \u2014\u00a0The University of Maine women's basketball fell to undefeated Kentucky, 74\u201328, Friday at the Daytona Beach Classic.",
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/gruber-kentucky.png",
       "published": "Fri, 27 Nov 2026 19:45:00 EST",
-      "sport": "Women's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "PREVIEW: Maine to meet #11 Kentucky, Tulane at Daytona Beach Classic",
-      "url": "https://goblackbears.com/news/2026/11/24/womens-basketball-preview-maine-to-meet-11-kentucky-tulane-at-daytona-beach-classic",
-      "summary": "ORONO, Maine -- Following a four-game homestand, the University of Maine women's basketball team will compete at the 2026 Daytona Beach Classic on Nov. 27 and 28. The Black Bears will open play on Friday at 4:45 p.m. against No. 11 Kentucky before meeting Tulane on Saturday at 11 a.m.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/gruber-oregon.png",
-      "published": "Tue, 24 Nov 2026 23:14:00 EST",
       "sport": "Women's Basketball",
       "source": "goblackbears"
     },
@@ -414,6 +396,16 @@
       "published": "Thu, 29 Oct 2026 15:53:00 EST",
       "sport": "Football",
       "source": "goblackbears"
+    },
+    {
+      "title": "UMaine men\u2019s hockey coach frustrated by lack of scoring punch",
+      "url": "https://www.bangordailynews.com/2026/12/12/sports/college-ice-hockey/umaine-mens-hockey-coach-frustrated-by-lack-of-scoring-punch/",
+      "summary": "\"I have never been around a team like this that continues to play hard and creates (scoring) chances but can\u2019t score,\u201d said coach Ben Barr.",
+      "image": "",
+      "published": "Sat, 12 Dec 2026 15:30:00 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
     },
     {
       "title": "UMass Lowell 3rd-string goalie shuts out UMaine hockey team",
@@ -601,16 +593,6 @@
       "summary": "It was certainly an encouraging weekend for UMaine when considering how the Black Bears dominated puck possession and offensive zone time.",
       "image": "",
       "published": "Wed, 11 Nov 2026 06:00:00 +0000",
-      "sport": "College Ice Hockey",
-      "source": "bdn",
-      "author": "Larry Mahoney"
-    },
-    {
-      "title": "Fowler scores early to lead UMaine hockey to win over UMass",
-      "url": "https://www.bangordailynews.com/2026/11/08/sports/fowler-scores-early-to-lead-umaine-hockey-to-win-over-umass/",
-      "summary": "The Black Bears broke a three-game losing streak to win 2-0 over the 19th-ranked Minutemen on Saturday.",
-      "image": "",
-      "published": "Sun, 08 Nov 2026 16:33:28 +0000",
       "sport": "College Ice Hockey",
       "source": "bdn",
       "author": "Larry Mahoney"
