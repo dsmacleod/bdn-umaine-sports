@@ -1,6 +1,15 @@
 {
-  "last_updated": "2026-12-12T16:35:14.137750+00:00",
+  "last_updated": "2026-12-13T03:32:15.699573+00:00",
   "articles": [
+    {
+      "title": "Men's basketball falls against Boston University on Saturday afternoon",
+      "url": "https://goblackbears.com/news/2026/12/12/mens-basketball-mens-basketball-falls-against-boston-university-on-saturday-afternoon",
+      "summary": "The University of Maine men's basketball program was defeated by Boston University of Saturday afternoon.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/DSC00223.jpg",
+      "published": "Sat, 12 Dec 2026 16:10:00 EST",
+      "sport": "Men's Basketball",
+      "source": "goblackbears"
+    },
     {
       "title": "PREVIEW: Women's Basketball to meet Rhode Island",
       "url": "https://goblackbears.com/news/2026/12/12/preview-womens-basketball-to-meet-rhode-island",
@@ -80,15 +89,6 @@
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/18/562A1544.jpg",
       "published": "Tue, 8 Dec 2026 23:05:00 EST",
       "sport": "Men's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Luise Reinwald earns All-Atlantic Region honors",
-      "url": "https://goblackbears.com/news/2026/12/8/womens-soccer-luise-reinwald-earns-all-atlantic-region-honors",
-      "summary": "The captain caps her Maine career with a spot on the Third Team.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/562A8480.jpg",
-      "published": "Tue, 8 Dec 2026 14:00:00 EST",
-      "sport": "Women's Soccer",
       "source": "goblackbears"
     },
     {
@@ -295,15 +295,6 @@
       "summary": "The University of Maine men's basketball program picked up their second-straight victory as they defeated Lafayette on Saturday evening, 82-73.",
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/DSC00271.JPG",
       "published": "Sat, 28 Nov 2026 18:55:00 EST",
-      "sport": "Men's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Men's basketball takes down Le Moyne in the opening game of the Lafayette Classic",
-      "url": "https://goblackbears.com/news/2026/11/27/mens-basketball-mens-basketball-takes-down-le-moyne-in-the-opening-game-of-the-lafayette-classic",
-      "summary": "The University of Maine men's basketball program picked up the win in the opening game of the Lafayette Classic over Le Moyne in overtime, 90-86.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/DSC00362.JPG",
-      "published": "Fri, 27 Nov 2026 16:45:00 EST",
       "sport": "Men's Basketball",
       "source": "goblackbears"
     },
@@ -598,6 +589,16 @@
       "author": "Larry Mahoney"
     },
     {
+      "title": "BU men\u2019s basketball uses strong second half to coast to victory over UMaine",
+      "url": "https://www.bangordailynews.com/2026/12/12/sports/college-basketball/bu-mens-basketball-uses-strong-second-half-to-coast-to-victory-over-umaine/",
+      "summary": "BU improved to 8-4 while UMaine fell to 5-9 after losing its third straight game.",
+      "image": "",
+      "published": "Sat, 12 Dec 2026 23:04:19 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
       "title": "Former Miss Maine basketball Lizzy Gruber thriving in bigger role for UMaine",
       "url": "https://www.bangordailynews.com/2026/12/11/sports/college-basketball/former-miss-maine-basketball-lizzy-gruber-umaine-joam40zk0w/",
       "summary": "Entering Sunday\u2019s game at the University of Rhode Island, the 6-foot-4 center is averaging 10.7 points and seven rebounds per game.",
@@ -756,16 +757,6 @@
       "sport": "College Basketball",
       "source": "bdn",
       "author": "Trey Stewart"
-    },
-    {
-      "title": "Maddie Fitzpatrick off to great start for UMaine women\u2019s basketball in new prominent role",
-      "url": "https://www.bangordailynews.com/2026/11/12/sports/college-basketball/maddie-fitzpatrick-umaine-womens-basketball/",
-      "summary": "Fitzpatrick had 14 and 19 points in her first two games and was named the America East Player of the Week.",
-      "image": "",
-      "published": "Thu, 12 Nov 2026 20:08:32 +0000",
-      "sport": "College Basketball",
-      "source": "bdn",
-      "author": "Larry Mahoney"
     },
     {
       "title": "UMaine football co-captain enters NCAA transfer portal",
