@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-12-13T15:37:31.438601+00:00",
+  "last_updated": "2026-12-14T02:55:01.356909+00:00",
   "articles": [
+    {
+      "title": "Women's Basketball drops decision at Rhode Island",
+      "url": "https://goblackbears.com/news/2026/12/13/womens-basketball-drops-decision-at-rhode-island",
+      "summary": "KINGSTON, R.I. - Lizzy Gruber scored a game-high 18 points, but the University of Maine women's basketball team fell to Rhode Island, 62\u201339, Sunday afternoon at the Ryan Center.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/gruber-uri.png",
+      "published": "Sun, 13 Dec 2026 15:03:00 EST",
+      "sport": "Women's Basketball",
+      "source": "goblackbears"
+    },
+    {
+      "title": "PREVIEW: Men's hockey hosts Army on Saturday to close out first half",
+      "url": "https://goblackbears.com/news/2026/12/13/mens-ice-hockey-preview-mens-hockey-hosts-army-to-close-out-first-half",
+      "summary": "The Black Bears and Black Knights will meet at 4 p.m. on Saturday.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/IMG_0008.jpg",
+      "published": "Sun, 13 Dec 2026 14:10:00 EST",
+      "sport": "Men's Ice Hockey",
+      "source": "goblackbears"
+    },
     {
       "title": "Men's basketball falls against Boston University on Saturday afternoon",
       "url": "https://goblackbears.com/news/2026/12/12/mens-basketball-mens-basketball-falls-against-boston-university-on-saturday-afternoon",
@@ -74,24 +92,6 @@
       "source": "goblackbears"
     },
     {
-      "title": "Women's Basketball falls to Fairfield at Portland Expo",
-      "url": "https://goblackbears.com/news/2026/12/9/womens-basketball-falls-to-fairfield-at-portland-expo",
-      "summary": "PORTLAND, Maine -- Maine women's basketball fell to Fairfield, 62\u201332, Wednesday evening at the Portland Expo in front of a crowd of 1,001.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/sain-fairfield.png",
-      "published": "Wed, 9 Dec 2026 20:28:00 EST",
-      "sport": "Women's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Men's basketball falls in battle against DePaul on Tuesday Night",
-      "url": "https://goblackbears.com/news/2026/12/8/mens-basketball-mens-basketball-falls-in-battle-against-depaul-on-tuesday-night",
-      "summary": "The University of Maine men's basketball program fell at Big East opponent DePaul on Tuesday night.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/18/562A1544.jpg",
-      "published": "Tue, 8 Dec 2026 23:05:00 EST",
-      "sport": "Men's Basketball",
-      "source": "goblackbears"
-    },
-    {
       "title": "WATCH: Season 5, Episode 3 of Journey North - Tenacity",
       "url": "https://goblackbears.com/news/2026/12/7/mens-ice-hockey-watch-season-5-episode-3-of-journey-north-tenacity",
       "summary": "Go inside and behind the scenes of Maine men's ice hockey with 'Journey North'",
@@ -155,12 +155,12 @@
       "source": "goblackbears"
     },
     {
-      "title": "Men's hockey comeback falls short in loss to Boston College",
-      "url": "https://goblackbears.com/news/2026/11/21/mens-ice-hockey-fleece-scores-first-career-goal-as-bc-edges-mens-hockey-4-3",
-      "summary": "Masun Fleece scored his first career goal.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/21/LindseyPellett-6712.jpg",
-      "published": "Sat, 21 Nov 2026 22:40:00 EST",
-      "sport": "Men's Ice Hockey",
+      "title": "Women's Basketball falls to Fairfield at Portland Expo",
+      "url": "https://goblackbears.com/news/2026/12/9/womens-basketball-falls-to-fairfield-at-portland-expo",
+      "summary": "PORTLAND, Maine -- Maine women's basketball fell to Fairfield, 62\u201332, Wednesday evening at the Portland Expo in front of a crowd of 1,001.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/sain-fairfield.png",
+      "published": "Wed, 9 Dec 2026 20:28:00 EST",
+      "sport": "Women's Basketball",
       "source": "goblackbears"
     },
     {
@@ -227,12 +227,12 @@
       "source": "goblackbears"
     },
     {
-      "title": "Black Bears drop opening game of Daytona Beach Classic to #11 Kentucky",
-      "url": "https://goblackbears.com/news/2026/11/27/womens-basketball-black-bears-drop-opening-game-of-daytona-beach-classic-to-kentucky",
-      "summary": "DAYTONA BEACH, Fla. \u2014\u00a0The University of Maine women's basketball fell to undefeated Kentucky, 74\u201328, Friday at the Daytona Beach Classic.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/gruber-kentucky.png",
-      "published": "Fri, 27 Nov 2026 19:45:00 EST",
-      "sport": "Women's Basketball",
+      "title": "Men's basketball falls in battle against DePaul on Tuesday Night",
+      "url": "https://goblackbears.com/news/2026/12/8/mens-basketball-mens-basketball-falls-in-battle-against-depaul-on-tuesday-night",
+      "summary": "The University of Maine men's basketball program fell at Big East opponent DePaul on Tuesday night.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/18/562A1544.jpg",
+      "published": "Tue, 8 Dec 2026 23:05:00 EST",
+      "sport": "Men's Basketball",
       "source": "goblackbears"
     },
     {

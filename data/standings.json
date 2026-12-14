@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T15:37:31.438601+00:00",
+  "last_updated": "2026-12-14T02:55:01.356909+00:00",
   "conferences": {
     "mhockey": {
       "teams": [
@@ -144,12 +144,12 @@
             "ga": 25
           },
           "overall": {
-            "gp": 18,
+            "gp": 19,
             "w": 9,
-            "l": 8,
+            "l": 9,
             "t": 1,
-            "gf": 48,
-            "ga": 49
+            "gf": 51,
+            "ga": 55
           },
           "is_umaine": false
         },
@@ -605,18 +605,18 @@
           "school": "Vermont",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "4-9",
+          "overall": "4-10",
           "pct": ".000",
-          "streak": "W1",
+          "streak": "L1",
           "is_umaine": false
         },
         {
           "school": "NJIT",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "3-10",
+          "overall": "3-11",
           "pct": ".000",
-          "streak": "W1",
+          "streak": "L1",
           "is_umaine": false
         }
       ]
@@ -629,18 +629,18 @@
           "school": "Bryant",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "9-2",
+          "overall": "10-2",
           "pct": ".000",
-          "streak": "L1",
+          "streak": "W1",
           "is_umaine": false
         },
         {
           "school": "NJIT",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "8-3",
+          "overall": "9-3",
           "pct": ".000",
-          "streak": "W2",
+          "streak": "W3",
           "is_umaine": false
         },
         {
@@ -656,9 +656,18 @@
           "school": "New Hampshire",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "8-4",
+          "overall": "9-4",
           "pct": ".000",
-          "streak": "W3",
+          "streak": "W4",
+          "is_umaine": false
+        },
+        {
+          "school": "Vermont",
+          "conference": "0-0",
+          "conference_pct": ".000",
+          "overall": "7-4",
+          "pct": ".000",
+          "streak": "W1",
           "is_umaine": false
         },
         {
@@ -668,15 +677,6 @@
           "overall": "8-5",
           "pct": ".000",
           "streak": "L1",
-          "is_umaine": false
-        },
-        {
-          "school": "Vermont",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "6-4",
-          "pct": ".000",
-          "streak": "L2",
           "is_umaine": false
         },
         {
@@ -701,9 +701,9 @@
           "school": "Maine",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "5-6",
+          "overall": "5-7",
           "pct": ".000",
-          "streak": "L1",
+          "streak": "L2",
           "is_umaine": true
         }
       ]
