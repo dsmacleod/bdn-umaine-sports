@@ -1,6 +1,33 @@
 {
-  "last_updated": "2026-12-15T09:07:52.521208+00:00",
+  "last_updated": "2026-12-15T21:16:18.223210+00:00",
   "articles": [
+    {
+      "title": "Walters tabbed America East Track Athelete of the Week",
+      "url": "https://goblackbears.com/news/2026/12/15/womens-track-and-field-walters-tabbed-america-east-track-athelete-of-the-week",
+      "summary": "University of Maine women's track and field senior Meredith Walters has been named the America East Female Track Performer of the Week for the second week in a row, as announced by the conference on Tuesday.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/40046801-E92F-4BBE-BFA4-9DE708DA289C.JPG",
+      "published": "Tue, 15 Dec 2026 11:00:00 EST",
+      "sport": "Women's Track and Field",
+      "source": "goblackbears"
+    },
+    {
+      "title": "Rush, Colson named America East award winners",
+      "url": "https://goblackbears.com/news/2026/12/15/mens-track-and-field-rush-colson-named-america-east-award-winners",
+      "summary": "University of Maine men's track and field standouts Kaleb Colson and Will Rush have earned America East weekly honors following a pair of record-breaking performances at the Black Bear Invitational, as announced by the conference on Tuesday.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/RushColson.png",
+      "published": "Tue, 15 Dec 2026 11:00:00 EST",
+      "sport": "Men's Track and Field",
+      "source": "goblackbears"
+    },
+    {
+      "title": "Maine Athletics announces promotions for Grunkemeyer and Woodcock",
+      "url": "https://goblackbears.com/news/2026/12/15/general-maine-athletics-announces-promotions-for-grunkemeyer-and-woodcock",
+      "summary": "ORONO, Maine \u2013 University of Maine Vice President and Director of Athletics Jude Killy has announced two promotions within the Maine Athletics administrative staff.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/6/8/field-house-campus.png",
+      "published": "Tue, 15 Dec 2026 08:00:00 EST",
+      "sport": "General",
+      "source": "goblackbears"
+    },
     {
       "title": "Women's Basketball drops decision at Rhode Island",
       "url": "https://goblackbears.com/news/2026/12/13/womens-basketball-drops-decision-at-rhode-island",
@@ -62,33 +89,6 @@
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/40046801-E92F-4BBE-BFA4-9DE708DA289C.JPG",
       "published": "Fri, 11 Dec 2026 21:21:00 EST",
       "sport": "Women's Track and Field",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Colson, Rush set school records in Black Bear invitational",
-      "url": "https://goblackbears.com/news/2026/12/11/mens-track-and-field-colson-rush-set-school-records-in-black-bear-invitational",
-      "summary": "The University of Maine men's track and field program captured nine event victories and set two school records at the Black Bear Invitational on Friday at the New Balance Field House.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/BF7EDABD-0600-4B42-BF8B-7FC36861ADDA_u9BqE.JPG",
-      "published": "Fri, 11 Dec 2026 21:07:00 EST",
-      "sport": "Men's Track and Field",
-      "source": "goblackbears"
-    },
-    {
-      "title": "PREVIEW: Men's basketball hosts Boston University on Saturday afternoon",
-      "url": "https://goblackbears.com/news/2026/12/11/mens-basketball-preview-mens-basketball-hosts-boston-university-on-saturday-afternoon",
-      "summary": "The University of Maine men's basketball program plays host to Boston University on Saturday, Dec. 12.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/562A6291.jpg",
-      "published": "Fri, 11 Dec 2026 11:00:00 EST",
-      "sport": "Men's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Olivia Grisdale, Luise Reinwald earn All-ECAC accolades",
-      "url": "https://goblackbears.com/news/2026/12/10/olivia-grisdale-luise-reinwald-earn-all-ecac-accolades",
-      "summary": "Reinwald was named to the First Team while Grisdale earned Second Team honors.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/_PEV9105.jpg",
-      "published": "Thu, 10 Dec 2026 11:02:00 EST",
-      "sport": "Women's Soccer",
       "source": "goblackbears"
     },
     {
@@ -224,6 +224,15 @@
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/sain-tulane.png",
       "published": "Sat, 28 Nov 2026 17:56:00 EST",
       "sport": "Women's Basketball",
+      "source": "goblackbears"
+    },
+    {
+      "title": "PREVIEW: Men's basketball hosts Boston University on Saturday afternoon",
+      "url": "https://goblackbears.com/news/2026/12/11/mens-basketball-preview-mens-basketball-hosts-boston-university-on-saturday-afternoon",
+      "summary": "The University of Maine men's basketball program plays host to Boston University on Saturday, Dec. 12.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/562A6291.jpg",
+      "published": "Fri, 11 Dec 2026 11:00:00 EST",
+      "sport": "Men's Basketball",
       "source": "goblackbears"
     },
     {
@@ -759,6 +768,16 @@
       "author": "Larry Mahoney"
     },
     {
+      "title": "UMaine football\u2019s 2 starting quarterbacks and a co-captain hit the transfer portal after a 1-10 season",
+      "url": "https://www.bangordailynews.com/2026/12/15/sports/college-football/umaine-football-quarterbacks-cocaptain-transfer-portal/",
+      "summary": "The Black Bears set school records for losses in a season and consecutive losses.",
+      "image": "",
+      "published": "Tue, 15 Dec 2026 18:28:43 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
       "title": "UMaine football co-captain enters NCAA transfer portal",
       "url": "https://www.bangordailynews.com/2026/12/02/sports/college-football/umaine-football-co-captain-enters-ncaa-transfer-portal/",
       "summary": "Anthony Iliano was a three-year starter for the Black Bears and played in 33 career games.",
@@ -947,16 +966,6 @@
       "sport": "High School Basketball",
       "source": "bdn",
       "author": "Trey Stewart"
-    },
-    {
-      "title": "Lizzy Gruber\u00a0and Kaliyah Sain lead UMaine women\u2019s basketball over Quinnipiac",
-      "url": "https://www.bangordailynews.com/2026/12/06/sports/umaine-sports/lizzy-gruber-kaliyah-sain-umaine-womens-basketball-quinnipiac/",
-      "summary": "The Black Bears used a 38-18 run in the first half to erase a seven-point deficit and never looked back.",
-      "image": "",
-      "published": "Sun, 06 Dec 2026 21:56:28 +0000",
-      "sport": "Sports",
-      "source": "bdn",
-      "author": "Larry Mahoney"
     }
   ]
 }
