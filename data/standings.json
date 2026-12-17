@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T20:35:01.150118+00:00",
+  "last_updated": "2026-12-17T08:06:40.464772+00:00",
   "conferences": {
     "mhockey": {
       "teams": [
@@ -551,9 +551,9 @@
           "school": "UMass Lowell",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "7-6",
+          "overall": "8-6",
           "pct": ".000",
-          "streak": "L1",
+          "streak": "W1",
           "is_umaine": false
         },
         {
@@ -596,9 +596,9 @@
           "school": "UAlbany",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "4-9",
+          "overall": "4-10",
           "pct": ".000",
-          "streak": "L7",
+          "streak": "L8",
           "is_umaine": false
         },
         {
@@ -644,21 +644,21 @@
           "is_umaine": false
         },
         {
-          "school": "UAlbany",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "8-3",
-          "pct": ".000",
-          "streak": "L1",
-          "is_umaine": false
-        },
-        {
           "school": "New Hampshire",
           "conference": "0-0",
           "conference_pct": ".000",
           "overall": "9-4",
           "pct": ".000",
           "streak": "W4",
+          "is_umaine": false
+        },
+        {
+          "school": "UAlbany",
+          "conference": "0-0",
+          "conference_pct": ".000",
+          "overall": "8-4",
+          "pct": ".000",
+          "streak": "L2",
           "is_umaine": false
         },
         {
@@ -680,21 +680,21 @@
           "is_umaine": false
         },
         {
-          "school": "UMass Lowell",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "7-5",
-          "pct": ".000",
-          "streak": "L1",
-          "is_umaine": false
-        },
-        {
           "school": "UMBC",
           "conference": "0-0",
           "conference_pct": ".000",
           "overall": "7-5",
           "pct": ".000",
           "streak": "W2",
+          "is_umaine": false
+        },
+        {
+          "school": "UMass Lowell",
+          "conference": "0-0",
+          "conference_pct": ".000",
+          "overall": "7-6",
+          "pct": ".000",
+          "streak": "L2",
           "is_umaine": false
         },
         {
