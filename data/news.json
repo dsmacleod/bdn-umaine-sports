@@ -1,6 +1,33 @@
 {
-  "last_updated": "2026-12-18T17:05:52.969529+00:00",
+  "last_updated": "2026-12-19T07:30:52.373059+00:00",
   "articles": [
+    {
+      "title": "PREVIEW: Women's Basketball closes out non-conference play Monday at George Washington",
+      "url": "https://goblackbears.com/news/2026/12/19/preview-womens-basketball-closes-out-non-conference-play-monday-at-george-washington",
+      "summary": "ORONO, Maine -- The Black Bears close out non-conference play with their first meeting with George Washington since 2011 when the teams meet Monday at 1 p.m.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/19/sain-quinnipiac.png",
+      "published": "Sat, 19 Dec 2026 00:18:00 EST",
+      "sport": "Women's Basketball",
+      "source": "goblackbears"
+    },
+    {
+      "title": "PREVIEW: Men's hockey hosts #19 Army on Saturday to close out first half",
+      "url": "https://goblackbears.com/news/2026/12/18/mens-ice-hockey-preview-mens-hockey-hosts-army-to-close-out-first-half",
+      "summary": "The Black Bears and Black Knights will meet at 4 p.m. on Saturday.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/IMG_0008.jpg",
+      "published": "Fri, 18 Dec 2026 14:10:00 EST",
+      "sport": "Men's Ice Hockey",
+      "source": "goblackbears"
+    },
+    {
+      "title": "Gibson Named FCS Central Football Third-Team All-American",
+      "url": "https://goblackbears.com/news/2026/12/18/gibson-named-fcs-central-football-third-team-all-american",
+      "summary": "It was announced on Friday that Jamaree Gibson was named an FCS Central Football Third-Team All-American.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/DSC01062.jpg",
+      "published": "Fri, 18 Dec 2026 13:00:00 EST",
+      "sport": "Football",
+      "source": "goblackbears"
+    },
     {
       "title": "Luise Reinwald earns Scholar All-East Region Honors",
       "url": "https://goblackbears.com/news/2026/12/16/womens-soccer-luise-reinwald-earns-scholar-all-east-region-honors",
@@ -56,30 +83,12 @@
       "source": "goblackbears"
     },
     {
-      "title": "PREVIEW: Men's hockey hosts #19 Army on Saturday to close out first half",
-      "url": "https://goblackbears.com/news/2026/12/13/mens-ice-hockey-preview-mens-hockey-hosts-army-to-close-out-first-half",
-      "summary": "The Black Bears and Black Knights will meet at 4 p.m. on Saturday.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/IMG_0008.jpg",
-      "published": "Sun, 13 Dec 2026 14:10:00 EST",
-      "sport": "Men's Ice Hockey",
-      "source": "goblackbears"
-    },
-    {
       "title": "Men's basketball falls against Boston University on Saturday afternoon",
       "url": "https://goblackbears.com/news/2026/12/12/mens-basketball-mens-basketball-falls-against-boston-university-on-saturday-afternoon",
       "summary": "The University of Maine men's basketball program was defeated by Boston University of Saturday afternoon.",
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/DSC00223.jpg",
       "published": "Sat, 12 Dec 2026 16:10:00 EST",
       "sport": "Men's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "PREVIEW: Women's Basketball to meet Rhode Island",
-      "url": "https://goblackbears.com/news/2026/12/12/preview-womens-basketball-to-meet-rhode-island",
-      "summary": "ORONO, Maine -- The University of Maine women's basketball team returns to the road when it travels to take on Rhode Island on Sunday, Dec. 13 at 1 p.m.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/Streams-Brown.png",
-      "published": "Sat, 12 Dec 2026 10:57:00 EST",
-      "sport": "Women's Basketball",
       "source": "goblackbears"
     },
     {
@@ -164,6 +173,15 @@
       "source": "goblackbears"
     },
     {
+      "title": "PREVIEW: Women's Basketball to meet Rhode Island",
+      "url": "https://goblackbears.com/news/2026/12/12/preview-womens-basketball-to-meet-rhode-island",
+      "summary": "ORONO, Maine -- The University of Maine women's basketball team returns to the road when it travels to take on Rhode Island on Sunday, Dec. 13 at 1 p.m.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/Streams-Brown.png",
+      "published": "Sat, 12 Dec 2026 10:57:00 EST",
+      "sport": "Women's Basketball",
+      "source": "goblackbears"
+    },
+    {
       "title": "Women's Basketball falls to Fairfield at Portland Expo",
       "url": "https://goblackbears.com/news/2026/12/9/womens-basketball-falls-to-fairfield-at-portland-expo",
       "summary": "PORTLAND, Maine -- Maine women's basketball fell to Fairfield, 62\u201332, Wednesday evening at the Portland Expo in front of a crowd of 1,001.",
@@ -214,15 +232,6 @@
       "summary": "ORONO, Maine -- The University of Maine women's basketball team concludes its three-game road trip when it travels to meet Michigan State on Thursday at 6:30 p.m. in the first meeting between the two schools since 1988.",
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/Sain_Brown.png",
       "published": "Tue, 1 Dec 2026 23:43:00 EST",
-      "sport": "Women's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Woods to miss remainder of 2026-27 season",
-      "url": "https://goblackbears.com/news/2026/11/30/womens-basketball-woods-to-miss-remainder-of-2026-27-season",
-      "summary": "ORONO, Maine \u2013 University of Maine head women's basketball coach Amy Vachon has announced that Lala Woods will miss the remainder of the 2026-27 season due to a knee injury suffered on Nov. 19 in a game against VCU.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/12/wood-action-siena.png",
-      "published": "Mon, 30 Nov 2026 17:39:00 EST",
       "sport": "Women's Basketball",
       "source": "goblackbears"
     },
@@ -385,15 +394,6 @@
       "summary": "The University of Maine football program fell at Rhode Island on Saturday afternoon in overtime, 14-13.",
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/10/31/DSC00470.jpg",
       "published": "Sat, 31 Oct 2026 15:06:00 EST",
-      "sport": "Football",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Jack Cosgrove (\u201878, \u201884G) to be inducted into UMaine Football Ring of Honor, Nov. 21",
-      "url": "https://goblackbears.com/news/2026/10/29/jack-cosgrove-78-81g-to-be-inducted-into-umaine-football-ring-of-honor-nov-21",
-      "summary": "ORONO, Maine \u2013 The University of Maine will officially induct former head coach Jack Cosgrove ('78, '84G) into its prestigious Football Ring of Honor on Saturday, Nov. 21 when the Black Bears host New Hampshire at 1 p.m.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/17/Cosgrove_HockeyVB-website.png",
-      "published": "Thu, 29 Oct 2026 15:53:00 EST",
       "sport": "Football",
       "source": "goblackbears"
     },
@@ -956,6 +956,16 @@
       "sport": "College Football",
       "source": "bdn",
       "author": "Larry Mahoney"
+    },
+    {
+      "title": "Orono\u2019s Moritz Wutzler hails from Germany. Through sports he\u2019s getting used to life in Maine.",
+      "url": "https://www.bangordailynews.com/2026/12/18/sports/high-school-basketball/orono-basketball-moritz-wutzler/",
+      "summary": "The 6-foot-4 junior played soccer in the fall. Now, he\u2019s getting valuable minutes for the Red Riot basketball team.",
+      "image": "",
+      "published": "Fri, 18 Dec 2026 19:44:00 +0000",
+      "sport": "High School Basketball",
+      "source": "bdn",
+      "author": "Trey Stewart"
     }
   ]
 }

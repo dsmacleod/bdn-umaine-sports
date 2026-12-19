@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T17:05:52.969529+00:00",
+  "last_updated": "2026-12-19T07:30:52.373059+00:00",
   "conferences": {
     "mhockey": {
       "teams": [
@@ -542,9 +542,9 @@
           "school": "Binghamton",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "7-5",
+          "overall": "8-5",
           "pct": ".000",
-          "streak": "L1",
+          "streak": "W1",
           "is_umaine": false
         },
         {
@@ -680,21 +680,21 @@
           "is_umaine": false
         },
         {
-          "school": "UMBC",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "7-5",
-          "pct": ".000",
-          "streak": "W2",
-          "is_umaine": false
-        },
-        {
           "school": "UMass Lowell",
           "conference": "0-0",
           "conference_pct": ".000",
           "overall": "7-6",
           "pct": ".000",
           "streak": "L2",
+          "is_umaine": false
+        },
+        {
+          "school": "UMBC",
+          "conference": "0-0",
+          "conference_pct": ".000",
+          "overall": "7-6",
+          "pct": ".000",
+          "streak": "L1",
           "is_umaine": false
         },
         {
