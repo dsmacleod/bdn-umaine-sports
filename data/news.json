@@ -1,6 +1,15 @@
 {
-  "last_updated": "2026-12-19T07:30:52.373059+00:00",
+  "last_updated": "2026-12-19T16:15:07.959115+00:00",
   "articles": [
+    {
+      "title": "Maine Hockey Launches \"$50 for 50\" Fundraising Campaign to Celebrate 50th Anniversary of Alfond Arena",
+      "url": "https://goblackbears.com/news/2026/12/19/general-maine-hockey-launches-50-for-50-fundraising-campaign-to-celebrate-50th-anniversary-of-alfond-arena",
+      "summary": "Fundraising campaign aims to rally 500 donors ahead of historic Alfond Arena's 50th Anniversary celebration",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/8/5/Artboard_1.png",
+      "published": "Sat, 19 Dec 2026 10:00:00 EST",
+      "sport": "General, Men's Ice Hockey, Women's Ice Hockey, Alfond Fund",
+      "source": "goblackbears"
+    },
     {
       "title": "PREVIEW: Women's Basketball closes out non-conference play Monday at George Washington",
       "url": "https://goblackbears.com/news/2026/12/19/preview-womens-basketball-closes-out-non-conference-play-monday-at-george-washington",
@@ -83,15 +92,6 @@
       "source": "goblackbears"
     },
     {
-      "title": "Men's basketball falls against Boston University on Saturday afternoon",
-      "url": "https://goblackbears.com/news/2026/12/12/mens-basketball-mens-basketball-falls-against-boston-university-on-saturday-afternoon",
-      "summary": "The University of Maine men's basketball program was defeated by Boston University of Saturday afternoon.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/DSC00223.jpg",
-      "published": "Sat, 12 Dec 2026 16:10:00 EST",
-      "sport": "Men's Basketball",
-      "source": "goblackbears"
-    },
-    {
       "title": "Skate with the Bears returns Dec. 19",
       "url": "https://goblackbears.com/news/2026/12/12/mens-ice-hockey-skate-with-the-bears-returns-dec-19",
       "summary": "Skate with the Bears returns Dec. 19 after the Army game.",
@@ -164,15 +164,6 @@
       "source": "goblackbears"
     },
     {
-      "title": "PREVIEW: Men's hockey, Cornell set for Saturday showdown at MSG",
-      "url": "https://goblackbears.com/news/2026/11/22/mens-ice-hockey-preview-mens-hockey-cornell-set-for-saturday-showdown-at-msg",
-      "summary": "Maine takes on the Cornell in the Frozen Apple at Madison Square Garden on Saturday, Nov. 28.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/22/IMG_9682.jpg",
-      "published": "Sun, 22 Nov 2026 11:55:00 EST",
-      "sport": "Men's Ice Hockey",
-      "source": "goblackbears"
-    },
-    {
       "title": "PREVIEW: Women's Basketball to meet Rhode Island",
       "url": "https://goblackbears.com/news/2026/12/12/preview-womens-basketball-to-meet-rhode-island",
       "summary": "ORONO, Maine -- The University of Maine women's basketball team returns to the road when it travels to take on Rhode Island on Sunday, Dec. 13 at 1 p.m.",
@@ -233,6 +224,15 @@
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/Sain_Brown.png",
       "published": "Tue, 1 Dec 2026 23:43:00 EST",
       "sport": "Women's Basketball",
+      "source": "goblackbears"
+    },
+    {
+      "title": "Men's basketball falls against Boston University on Saturday afternoon",
+      "url": "https://goblackbears.com/news/2026/12/12/mens-basketball-mens-basketball-falls-against-boston-university-on-saturday-afternoon",
+      "summary": "The University of Maine men's basketball program was defeated by Boston University of Saturday afternoon.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/DSC00223.jpg",
+      "published": "Sat, 12 Dec 2026 16:10:00 EST",
+      "sport": "Men's Basketball",
       "source": "goblackbears"
     },
     {
