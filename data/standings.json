@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T16:15:07.959115+00:00",
+  "last_updated": "2026-12-20T07:40:24.098182+00:00",
   "conferences": {
     "mhockey": {
       "teams": [
@@ -69,12 +69,12 @@
             "ga": 23
           },
           "overall": {
-            "gp": 18,
+            "gp": 19,
             "w": 9,
-            "l": 7,
+            "l": 8,
             "t": 2,
-            "gf": 39,
-            "ga": 39
+            "gf": 41,
+            "ga": 43
           },
           "is_umaine": false
         },
@@ -244,12 +244,12 @@
             "ga": 28
           },
           "overall": {
-            "gp": 18,
+            "gp": 19,
             "w": 7,
             "l": 10,
-            "t": 1,
-            "gf": 37,
-            "ga": 40
+            "t": 2,
+            "gf": 41,
+            "ga": 44
           },
           "is_umaine": true
         },
@@ -593,21 +593,21 @@
           "is_umaine": true
         },
         {
-          "school": "UAlbany",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "4-10",
-          "pct": ".000",
-          "streak": "L8",
-          "is_umaine": false
-        },
-        {
           "school": "Vermont",
           "conference": "0-0",
           "conference_pct": ".000",
           "overall": "4-10",
           "pct": ".000",
           "streak": "L1",
+          "is_umaine": false
+        },
+        {
+          "school": "UAlbany",
+          "conference": "0-0",
+          "conference_pct": ".000",
+          "overall": "4-11",
+          "pct": ".000",
+          "streak": "L9",
           "is_umaine": false
         },
         {
@@ -656,27 +656,27 @@
           "school": "UAlbany",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "8-4",
+          "overall": "9-4",
           "pct": ".000",
-          "streak": "L2",
+          "streak": "W1",
           "is_umaine": false
         },
         {
           "school": "Vermont",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "8-4",
+          "overall": "9-4",
           "pct": ".000",
-          "streak": "W2",
+          "streak": "W3",
           "is_umaine": false
         },
         {
           "school": "Binghamton",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "8-5",
+          "overall": "8-6",
           "pct": ".000",
-          "streak": "L1",
+          "streak": "L2",
           "is_umaine": false
         },
         {

@@ -1,6 +1,15 @@
 {
-  "last_updated": "2026-12-19T16:15:07.959115+00:00",
+  "last_updated": "2026-12-20T07:40:24.098182+00:00",
   "articles": [
+    {
+      "title": "Men's hockey, #19 Army battle to 4-4 tie in non-conference action",
+      "url": "https://goblackbears.com/news/2026/12/19/mens-ice-hockey-19-army-and-mens-hockey-battle-to-4-4-tie",
+      "summary": "Masun Fleece scored twice for Maine.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/DSC08510.jpg",
+      "published": "Sat, 19 Dec 2026 22:09:00 EST",
+      "sport": "Men's Ice Hockey",
+      "source": "goblackbears"
+    },
     {
       "title": "Maine Hockey Launches \"$50 for 50\" Fundraising Campaign to Celebrate 50th Anniversary of Alfond Arena",
       "url": "https://goblackbears.com/news/2026/12/19/general-maine-hockey-launches-50-for-50-fundraising-campaign-to-celebrate-50th-anniversary-of-alfond-arena",
@@ -83,15 +92,6 @@
       "source": "goblackbears"
     },
     {
-      "title": "Women's Basketball drops decision at Rhode Island",
-      "url": "https://goblackbears.com/news/2026/12/13/womens-basketball-drops-decision-at-rhode-island",
-      "summary": "KINGSTON, R.I. - Lizzy Gruber scored a game-high 18 points, but the University of Maine women's basketball team fell to Rhode Island, 62\u201339, Sunday afternoon at the Ryan Center.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/gruber-uri.png",
-      "published": "Sun, 13 Dec 2026 15:03:00 EST",
-      "sport": "Women's Basketball",
-      "source": "goblackbears"
-    },
-    {
       "title": "Skate with the Bears returns Dec. 19",
       "url": "https://goblackbears.com/news/2026/12/12/mens-ice-hockey-skate-with-the-bears-returns-dec-19",
       "summary": "Skate with the Bears returns Dec. 19 after the Army game.",
@@ -155,12 +155,12 @@
       "source": "goblackbears"
     },
     {
-      "title": "Men's hockey falls to Cornell at Madison Square Garden, 3-2",
-      "url": "https://goblackbears.com/news/2026/11/28/mens-ice-hockey-mens-hockey-falls-to-cornell-at-madison-square-garden-3-2",
-      "summary": "Sam Alfano had two goals for Maine.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/DSC04407.jpeg",
-      "published": "Sat, 28 Nov 2026 15:48:00 EST",
-      "sport": "Men's Ice Hockey",
+      "title": "Women's Basketball drops decision at Rhode Island",
+      "url": "https://goblackbears.com/news/2026/12/13/womens-basketball-drops-decision-at-rhode-island",
+      "summary": "KINGSTON, R.I. - Lizzy Gruber scored a game-high 18 points, but the University of Maine women's basketball team fell to Rhode Island, 62\u201339, Sunday afternoon at the Ryan Center.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/13/gruber-uri.png",
+      "published": "Sun, 13 Dec 2026 15:03:00 EST",
+      "sport": "Women's Basketball",
       "source": "goblackbears"
     },
     {
@@ -398,6 +398,16 @@
       "source": "goblackbears"
     },
     {
+      "title": "UMaine hockey earns tie with late, extra-attacker goal",
+      "url": "https://www.bangordailynews.com/2026/12/19/sports/umaine-hockey-earns-tie-with-late-extra-attacker-goal/",
+      "summary": "UMaine junior defenseman and Bemidji State transfer Isa Parekh tied it with 19 seconds remaining.",
+      "image": "",
+      "published": "Sun, 20 Dec 2026 01:24:00 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
       "title": "3 former UMaine women\u2019s ice hockey standouts playing on the biggest stage in the PWHL",
       "url": "https://www.bangordailynews.com/2026/12/18/sports/college-ice-hockey/umaine-women-ice-hockey-standouts-pwhl/",
       "summary": "Right wing Tereza Vanisova, UMaine\u2019s all-time leading scorer, is in her second season with the Vancouver Goldeneyes.",
@@ -583,16 +593,6 @@
       "summary": "But goal scoring is still an issue for the Black Bears.",
       "image": "",
       "published": "Tue, 17 Nov 2026 18:29:13 +0000",
-      "sport": "College Ice Hockey",
-      "source": "bdn",
-      "author": "Larry Mahoney"
-    },
-    {
-      "title": "Boija posts second straight shutout, UMaine hockey skates to 0-0 tie at UVM",
-      "url": "https://www.bangordailynews.com/2026/11/13/sports/college-ice-hockey/umaine-hockey-ties-uvm/",
-      "summary": "The teams will conclude their series on Saturday at 5 p.m.",
-      "image": "",
-      "published": "Sat, 14 Nov 2026 03:06:21 +0000",
       "sport": "College Ice Hockey",
       "source": "bdn",
       "author": "Larry Mahoney"
