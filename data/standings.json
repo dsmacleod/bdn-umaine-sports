@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T08:29:15.286113+00:00",
+  "last_updated": "2026-12-21T20:34:59.562244+00:00",
   "conferences": {
     "mhockey": {
       "teams": [
@@ -644,19 +644,10 @@
           "is_umaine": false
         },
         {
-          "school": "New Hampshire",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "9-4",
-          "pct": ".000",
-          "streak": "W4",
-          "is_umaine": false
-        },
-        {
           "school": "UAlbany",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "9-4",
+          "overall": "10-4",
           "pct": ".000",
           "streak": "W1",
           "is_umaine": false
@@ -671,12 +662,30 @@
           "is_umaine": false
         },
         {
+          "school": "New Hampshire",
+          "conference": "0-0",
+          "conference_pct": ".000",
+          "overall": "9-5",
+          "pct": ".000",
+          "streak": "L1",
+          "is_umaine": false
+        },
+        {
           "school": "Binghamton",
+          "conference": "0-0",
+          "conference_pct": ".000",
+          "overall": "9-6",
+          "pct": ".000",
+          "streak": "W1",
+          "is_umaine": false
+        },
+        {
+          "school": "UMBC",
           "conference": "0-0",
           "conference_pct": ".000",
           "overall": "8-6",
           "pct": ".000",
-          "streak": "L2",
+          "streak": "W1",
           "is_umaine": false
         },
         {
@@ -689,21 +698,12 @@
           "is_umaine": false
         },
         {
-          "school": "UMBC",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "7-6",
-          "pct": ".000",
-          "streak": "L1",
-          "is_umaine": false
-        },
-        {
           "school": "Maine",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "5-7",
+          "overall": "5-8",
           "pct": ".000",
-          "streak": "L2",
+          "streak": "L3",
           "is_umaine": true
         }
       ]
