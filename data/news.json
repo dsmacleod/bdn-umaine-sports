@@ -1,6 +1,15 @@
 {
-  "last_updated": "2026-12-20T16:31:18.337230+00:00",
+  "last_updated": "2026-12-21T08:29:15.286113+00:00",
   "articles": [
+    {
+      "title": "PREVIEW: Men's basketball hosts Merrimack in final home game of 2026",
+      "url": "https://goblackbears.com/news/2026/12/20/mens-basketball-preview-mens-basketball-hosts-merrimack-in-final-home-game-of-2026",
+      "summary": "The University of Maine men's basketball program will host Merrimack on Monday, Dec. 21.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/19/562A4909.jpg",
+      "published": "Sun, 20 Dec 2026 16:55:00 EST",
+      "sport": "Men's Basketball",
+      "source": "goblackbears"
+    },
     {
       "title": "Men's hockey, #19 Army battle to 4-4 tie in non-conference action",
       "url": "https://goblackbears.com/news/2026/12/19/mens-ice-hockey-19-army-and-mens-hockey-battle-to-4-4-tie",
@@ -80,15 +89,6 @@
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/15/RushColson.png",
       "published": "Tue, 15 Dec 2026 11:00:00 EST",
       "sport": "Men's Track and Field",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Maine Athletics announces promotions for Grunkemeyer and Woodcock",
-      "url": "https://goblackbears.com/news/2026/12/15/general-maine-athletics-announces-promotions-for-grunkemeyer-and-woodcock",
-      "summary": "ORONO, Maine \u2013 University of Maine Vice President and Director of Athletics Jude Killy has announced two promotions within the Maine Athletics administrative staff.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/6/8/field-house-campus.png",
-      "published": "Tue, 15 Dec 2026 08:00:00 EST",
-      "sport": "General",
       "source": "goblackbears"
     },
     {
@@ -304,15 +304,6 @@
       "summary": "The University of Maine men's basketball program was defeated by Niagara on the final day of the Lafayette Classic, 89-80. Maine went 2-1 in the tournament.",
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/562A9641.jpg",
       "published": "Sun, 29 Nov 2026 14:12:00 EST",
-      "sport": "Men's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Men's Basketball moves to 2-0 in the Lafayette Classic with victory over Lafayette",
-      "url": "https://goblackbears.com/news/2026/11/28/mens-basketball-moves-to-2-0-in-the-lafayette-classic-with-victory-over-lafayette",
-      "summary": "The University of Maine men's basketball program picked up their second-straight victory as they defeated Lafayette on Saturday evening, 82-73.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/DSC00271.JPG",
-      "published": "Sat, 28 Nov 2026 18:55:00 EST",
       "sport": "Men's Basketball",
       "source": "goblackbears"
     },

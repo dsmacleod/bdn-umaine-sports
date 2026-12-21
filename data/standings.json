@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T16:31:18.337230+00:00",
+  "last_updated": "2026-12-21T08:29:15.286113+00:00",
   "conferences": {
     "mhockey": {
       "teams": [
@@ -551,7 +551,16 @@
           "school": "UMass Lowell",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "8-6",
+          "overall": "8-7",
+          "pct": ".000",
+          "streak": "L1",
+          "is_umaine": false
+        },
+        {
+          "school": "Bryant",
+          "conference": "0-0",
+          "conference_pct": ".000",
+          "overall": "6-8",
           "pct": ".000",
           "streak": "W1",
           "is_umaine": false
@@ -560,9 +569,9 @@
           "school": "New Hampshire",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "6-7",
+          "overall": "6-8",
           "pct": ".000",
-          "streak": "L3",
+          "streak": "L4",
           "is_umaine": false
         },
         {
@@ -572,15 +581,6 @@
           "overall": "6-8",
           "pct": ".000",
           "streak": "L2",
-          "is_umaine": false
-        },
-        {
-          "school": "Bryant",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "5-8",
-          "pct": ".000",
-          "streak": "L3",
           "is_umaine": false
         },
         {
@@ -596,9 +596,9 @@
           "school": "Vermont",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "4-10",
+          "overall": "5-10",
           "pct": ".000",
-          "streak": "L1",
+          "streak": "W1",
           "is_umaine": false
         },
         {
