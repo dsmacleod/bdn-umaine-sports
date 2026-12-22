@@ -1,6 +1,15 @@
 {
-  "last_updated": "2026-12-21T20:34:59.562244+00:00",
+  "last_updated": "2026-12-22T08:32:11.111260+00:00",
   "articles": [
+    {
+      "title": "Men's basketball falls against Merrimack on Monday afternoon",
+      "url": "https://goblackbears.com/news/2026/12/21/mens-basketball-mens-basketball-falls-against-merrimack-on-monday-afternoon",
+      "summary": "The University of Maine men's basketball program was defeated by Merrimack on Monday afternoon.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/DSC00107__1_.jpg",
+      "published": "Mon, 21 Dec 2026 16:01:00 EST",
+      "sport": "Men's Basketball",
+      "source": "goblackbears"
+    },
     {
       "title": "Gruber scores 20 in loss at George Washington",
       "url": "https://goblackbears.com/news/2026/12/21/womens-basketball-gruber-scores-20-in-loss-at-george-washington",
@@ -83,15 +92,6 @@
       "source": "goblackbears"
     },
     {
-      "title": "Women's Basketball annual Cub Club game set for Dec. 31",
-      "url": "https://goblackbears.com/news/2026/12/16/womens-basketball-annual-cub-club-game-set-for-dec-31",
-      "summary": "ORONO, Maine -- The University of Maine women's basketball team is excited to welcome all Bananas Cub Club members to the Dec. 31 America East conference opener\u00a0when the Black Bears host Vermont at 1 p.m. in a rematch of the 2026 America East Championship. The Bananas Cub Club is proudly presented by Bangor Savings Bank.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2023/12/8/bananas-bball.png",
-      "published": "Wed, 16 Dec 2026 06:13:00 EST",
-      "sport": "Women's Basketball",
-      "source": "goblackbears"
-    },
-    {
       "title": "Skate with the Bears returns Dec. 19",
       "url": "https://goblackbears.com/news/2026/12/12/mens-ice-hockey-skate-with-the-bears-returns-dec-19",
       "summary": "Skate with the Bears returns Dec. 19 after the Army game.",
@@ -152,6 +152,15 @@
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/IMG_4791.jpg",
       "published": "Sun, 29 Nov 2026 11:00:00 EST",
       "sport": "Men's Ice Hockey",
+      "source": "goblackbears"
+    },
+    {
+      "title": "Women's Basketball annual Cub Club game set for Dec. 31",
+      "url": "https://goblackbears.com/news/2026/12/16/womens-basketball-annual-cub-club-game-set-for-dec-31",
+      "summary": "ORONO, Maine -- The University of Maine women's basketball team is excited to welcome all Bananas Cub Club members to the Dec. 31 America East conference opener\u00a0when the Black Bears host Vermont at 1 p.m. in a rematch of the 2026 America East Championship. The Bananas Cub Club is proudly presented by Bangor Savings Bank.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2023/12/8/bananas-bball.png",
+      "published": "Wed, 16 Dec 2026 06:13:00 EST",
+      "sport": "Women's Basketball",
       "source": "goblackbears"
     },
     {
@@ -290,15 +299,6 @@
       "source": "goblackbears"
     },
     {
-      "title": "Men's basketball falls in tournament finale against Niagara",
-      "url": "https://goblackbears.com/news/2026/11/29/mens-basketball-mens-basketball-falls-in-tournament-finale-against-niagara",
-      "summary": "The University of Maine men's basketball program was defeated by Niagara on the final day of the Lafayette Classic, 89-80. Maine went 2-1 in the tournament.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/562A9641.jpg",
-      "published": "Sun, 29 Nov 2026 14:12:00 EST",
-      "sport": "Men's Basketball",
-      "source": "goblackbears"
-    },
-    {
       "title": "Football announces early signing day signees",
       "url": "https://goblackbears.com/news/2026/12/2/football-announces-early-signing-day-signees",
       "summary": "Head football coach Jordan Stevens\u00a0announced 12 recruits signed with the University of Maine football program during the early signing period on Dec. 2.",
@@ -378,6 +378,16 @@
       "published": "Sat, 31 Oct 2026 15:06:00 EST",
       "sport": "Football",
       "source": "goblackbears"
+    },
+    {
+      "title": "Boston College suspends men\u2019s hockey program after hazing investigation",
+      "url": "https://www.bangordailynews.com/2026/12/21/sports/college-ice-hockey/boston-college-suspends-mens-hockey-program-hazing/",
+      "summary": "Boston College beat the University of Maine in a pair of games in November.",
+      "image": "",
+      "published": "Mon, 21 Dec 2026 21:21:00 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Tribune Content Agency"
     },
     {
       "title": "UMaine hockey earns tie with late, extra-attacker goal",
@@ -570,12 +580,22 @@
       "author": "Larry Mahoney"
     },
     {
-      "title": "Analysis: Team defense and goaltending put UMaine men\u2019s hockey on positive path",
-      "url": "https://www.bangordailynews.com/2026/11/17/sports/college-ice-hockey/umaine-black-bears-mens-hockey-defense-goaltending-analysis/",
-      "summary": "But goal scoring is still an issue for the Black Bears.",
+      "title": "Merrimack College men\u2019s basketball uses strong 2nd half to subdue UMaine",
+      "url": "https://www.bangordailynews.com/2026/12/21/sports/college-basketball/merrimack-college-mens-basketball-beats-umaine/",
+      "summary": "The Warriors outscored The Black Bears 41-22 in the second half to pull away for a 72-56 win.",
       "image": "",
-      "published": "Tue, 17 Nov 2026 18:29:13 +0000",
-      "sport": "College Ice Hockey",
+      "published": "Tue, 22 Dec 2026 00:31:00 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "George Washington women\u2019s basketball beats UMaine",
+      "url": "https://www.bangordailynews.com/2026/12/21/sports/college-basketball/george-washington-womens-basketball-beats-umaine/",
+      "summary": "The Black Bears will take a three-game losing streak into their Dec. 31 America East opener against defending champ Vermont.",
+      "image": "",
+      "published": "Mon, 21 Dec 2026 23:03:00 +0000",
+      "sport": "College Basketball",
       "source": "bdn",
       "author": "Larry Mahoney"
     },
@@ -738,16 +758,6 @@
       "sport": "College Basketball",
       "source": "bdn",
       "author": "Trey Stewart"
-    },
-    {
-      "title": "Drexel men\u2019s basketball uses late free throws to hold off UMaine",
-      "url": "https://www.bangordailynews.com/2026/11/16/sports/college-basketball/orono-maine-umaine-men-basketball-loss-home-drexel/",
-      "summary": "It was UMaine\u2019s third straight loss, all of which came by six points or less.",
-      "image": "",
-      "published": "Mon, 16 Nov 2026 18:13:31 +0000",
-      "sport": "College Basketball",
-      "source": "bdn",
-      "author": "Larry Mahoney"
     },
     {
       "title": "UMaine football\u2019s 2 starting quarterbacks and a co-captain hit the transfer portal after a 1-10 season",
