@@ -1,6 +1,15 @@
 {
-  "last_updated": "2026-12-22T08:32:11.111260+00:00",
+  "last_updated": "2026-12-22T18:30:02.202324+00:00",
   "articles": [
+    {
+      "title": "Maine Athletics mourns the pass of former head football coach Jack Bicknell",
+      "url": "https://goblackbears.com/news/2026/12/22/football-maine-athletics-mourns-the-pass-of-former-head-football-coach-jack-bicknell",
+      "summary": "The University of Maine athletics department was saddened to learn of the passing of former head football coach, Jack Bicknell.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/Bicknell.png",
+      "published": "Tue, 22 Dec 2026 09:29:00 EST",
+      "sport": "Football",
+      "source": "goblackbears"
+    },
     {
       "title": "Men's basketball falls against Merrimack on Monday afternoon",
       "url": "https://goblackbears.com/news/2026/12/21/mens-basketball-mens-basketball-falls-against-merrimack-on-monday-afternoon",
@@ -80,15 +89,6 @@
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/DSC01062.jpg",
       "published": "Fri, 18 Dec 2026 13:00:00 EST",
       "sport": "Football",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Luise Reinwald earns Scholar All-East Region Honors",
-      "url": "https://goblackbears.com/news/2026/12/16/womens-soccer-luise-reinwald-earns-scholar-all-east-region-honors",
-      "summary": "Reinwald was named to the Division I Scholar All-East Region Team.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/10/18/AEM_202610182730.jpg",
-      "published": "Wed, 16 Dec 2026 21:00:00 EST",
-      "sport": "Women's Soccer",
       "source": "goblackbears"
     },
     {
@@ -371,13 +371,14 @@
       "source": "goblackbears"
     },
     {
-      "title": "Football falls at Rhode Island in overtime on Saturday afternoon",
-      "url": "https://goblackbears.com/news/2026/10/31/football-falls-at-rhode-island-in-overtime-on-saturday-afternoon",
-      "summary": "The University of Maine football program fell at Rhode Island on Saturday afternoon in overtime, 14-13.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/10/31/DSC00470.jpg",
-      "published": "Sat, 31 Oct 2026 15:06:00 EST",
-      "sport": "Football",
-      "source": "goblackbears"
+      "title": "Analysis: UMaine hopes to ride momentum of dramatic Army tie into the 2nd half of the season",
+      "url": "https://www.bangordailynews.com/2026/12/22/sports/college-ice-hockey/umaine-hockey-army-tie-turnaround-momentum/",
+      "summary": "The Black Bears needed a good performance and a result \u2014 and they got one.",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 16:38:16 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
     },
     {
       "title": "Boston College suspends men\u2019s hockey program after hazing investigation",
@@ -565,16 +566,6 @@
       "summary": "During a five-game unbeaten streak, UMaine has allowed only three goals.",
       "image": "",
       "published": "Thu, 19 Nov 2026 16:25:50 +0000",
-      "sport": "College Ice Hockey",
-      "source": "bdn",
-      "author": "Larry Mahoney"
-    },
-    {
-      "title": "Albin Boija\u2019s resurgence in net powering UMaine hockey\u2019s success",
-      "url": "https://www.bangordailynews.com/2026/11/19/sports/college-ice-hockey/albin-boija-umaine-hockeys-success-joam40zk0w/",
-      "summary": "Boija is the reigning Hockey East Goaltender of the Week after stopping 42 of 43 shots in a 0-0 tie and a 3-1 win at nationally-ranked Vermont last weekend.",
-      "image": "",
-      "published": "Thu, 19 Nov 2026 06:00:00 +0000",
       "sport": "College Ice Hockey",
       "source": "bdn",
       "author": "Larry Mahoney"
