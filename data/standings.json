@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T18:24:54.125536+00:00",
+  "last_updated": "2026-12-24T08:22:09.301872+00:00",
   "conferences": {
     "mhockey": {
       "teams": [
@@ -614,9 +614,9 @@
           "school": "NJIT",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "3-11",
+          "overall": "3-12",
           "pct": ".000",
-          "streak": "L1",
+          "streak": "L2",
           "is_umaine": false
         }
       ]
