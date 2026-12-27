@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-12-27T08:18:20.085518+00:00",
+  "last_updated": "2026-12-27T17:37:44.648149+00:00",
   "articles": [
+    {
+      "title": "Alfond Stories: Part 1",
+      "url": "https://goblackbears.com/news/2026/12/27/mens-ice-hockey-alfond-stories-part-1",
+      "summary": "For five decades, Alfond Arena has been home to unforgettable moments, incredible memories and generations of Black Bear fans.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/8/5/Artboard_1.png",
+      "published": "Sun, 27 Dec 2026 11:10:00 EST",
+      "sport": "Men's Ice Hockey",
+      "source": "goblackbears"
+    },
+    {
+      "title": "PREVIEW: Men's hockey hosts #14 Miami to kick off 2027",
+      "url": "https://goblackbears.com/news/2026/12/27/mens-ice-hockey-preview-mens-hockey-hosts-miami-to-kick-off-2027",
+      "summary": "The RedHawks and Black Bears will meet at Alfond Arena on Jan. 1 and Jan. 2.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/27/IMG_4914.jpg",
+      "published": "Sun, 27 Dec 2026 10:45:00 EST",
+      "sport": "Men's Ice Hockey",
+      "source": "goblackbears"
+    },
     {
       "title": "Men's basketball falls against Merrimack on Monday afternoon",
       "url": "https://goblackbears.com/news/2026/12/21/mens-basketball-mens-basketball-falls-against-merrimack-on-monday-afternoon",
@@ -74,24 +92,6 @@
       "source": "goblackbears"
     },
     {
-      "title": "Gibson Named FCS Central Football Third-Team All-American",
-      "url": "https://goblackbears.com/news/2026/12/18/gibson-named-fcs-central-football-third-team-all-american",
-      "summary": "It was announced on Friday that Jamaree Gibson was named an FCS Central Football Third-Team All-American.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/DSC01062.jpg",
-      "published": "Fri, 18 Dec 2026 13:00:00 EST",
-      "sport": "Football",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Luise Reinwald earns Scholar All-East Region Honors",
-      "url": "https://goblackbears.com/news/2026/12/16/womens-soccer-luise-reinwald-earns-scholar-all-east-region-honors",
-      "summary": "Reinwald was named to the Division I Scholar All-East Region Team.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/10/18/AEM_202610182730.jpg",
-      "published": "Wed, 16 Dec 2026 21:00:00 EST",
-      "sport": "Women's Soccer",
-      "source": "goblackbears"
-    },
-    {
       "title": "Skate with the Bears returns Dec. 19",
       "url": "https://goblackbears.com/news/2026/12/12/mens-ice-hockey-skate-with-the-bears-returns-dec-19",
       "summary": "Skate with the Bears returns Dec. 19 after the Army game.",
@@ -133,24 +133,6 @@
       "summary": "Sully Scholle scored the OT winner while Albin Boija made 27 saves.",
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/_PEV1864-2.jpg",
       "published": "Sat, 5 Dec 2026 23:37:00 EST",
-      "sport": "Men's Ice Hockey",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Wildcats get past Black Bears in Border Battle",
-      "url": "https://goblackbears.com/news/2026/12/4/mens-ice-hockey-wildcats-get-past-black-bears-in-border-battle",
-      "summary": "Owen Fowler and Rowan Calvert scored for Maine in the 4-2 loss.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/_PEV1193.jpg",
-      "published": "Fri, 4 Dec 2026 22:02:00 EST",
-      "sport": "Men's Ice Hockey",
-      "source": "goblackbears"
-    },
-    {
-      "title": "PREVIEW: Men's hockey renews Border Battle at UNH this weekend",
-      "url": "https://goblackbears.com/news/2026/11/29/mens-ice-hockey-preview-mens-hockey-renews-border-battle-at-unh-this-weekend",
-      "summary": "Puck drop is set for 7 p.m. on both Friday, Dec. 4 and Saturday, Dec. 5.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/IMG_4791.jpg",
-      "published": "Sun, 29 Nov 2026 11:00:00 EST",
       "sport": "Men's Ice Hockey",
       "source": "goblackbears"
     },
@@ -304,6 +286,15 @@
       "summary": "The University of Maine athletics department was saddened to learn of the passing of former head football coach, Jack Bicknell.",
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/Bicknell.png",
       "published": "Tue, 22 Dec 2026 09:29:00 EST",
+      "sport": "Football",
+      "source": "goblackbears"
+    },
+    {
+      "title": "Gibson Named FCS Central Football Third-Team All-American",
+      "url": "https://goblackbears.com/news/2026/12/18/gibson-named-fcs-central-football-third-team-all-american",
+      "summary": "It was announced on Friday that Jamaree Gibson was named an FCS Central Football Third-Team All-American.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/18/DSC01062.jpg",
+      "published": "Fri, 18 Dec 2026 13:00:00 EST",
       "sport": "Football",
       "source": "goblackbears"
     },
