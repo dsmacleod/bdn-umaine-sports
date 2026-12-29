@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T21:48:36.185134+00:00",
+  "last_updated": "2026-12-29T09:10:21.442083+00:00",
   "conferences": {
     "mhockey": {
       "teams": [
@@ -635,6 +635,15 @@
           "is_umaine": false
         },
         {
+          "school": "Vermont",
+          "conference": "0-0",
+          "conference_pct": ".000",
+          "overall": "10-4",
+          "pct": ".000",
+          "streak": "W4",
+          "is_umaine": false
+        },
+        {
           "school": "NJIT",
           "conference": "0-0",
           "conference_pct": ".000",
@@ -644,12 +653,12 @@
           "is_umaine": false
         },
         {
-          "school": "Vermont",
+          "school": "New Hampshire",
           "conference": "0-0",
           "conference_pct": ".000",
-          "overall": "9-4",
+          "overall": "10-5",
           "pct": ".000",
-          "streak": "W3",
+          "streak": "W1",
           "is_umaine": false
         },
         {
@@ -657,15 +666,6 @@
           "conference": "0-0",
           "conference_pct": ".000",
           "overall": "10-5",
-          "pct": ".000",
-          "streak": "L1",
-          "is_umaine": false
-        },
-        {
-          "school": "New Hampshire",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "9-5",
           "pct": ".000",
           "streak": "L1",
           "is_umaine": false
