@@ -1,6 +1,15 @@
 {
-  "last_updated": "2027-01-01T09:22:36.536553+00:00",
+  "last_updated": "2027-01-01T19:14:00.700785+00:00",
   "articles": [
+    {
+      "title": "PREVIEW: Men's basketball opens up America East action at Bryant on Saturday",
+      "url": "https://goblackbears.com/news/2027/1/1/mens-basketball-preview-mens-basketball-opens-up-america-east-action-at-bryant-on-saturday",
+      "summary": "The University of Maine men's basketball program heads to Bryant on Saturday, Jan. 2 to open up America East play.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/DSC00258.jpg",
+      "published": "Fri, 1 Jan 2027 09:00:00 EST",
+      "sport": "Men's Basketball",
+      "source": "goblackbears"
+    },
     {
       "title": "Sain's 28 points lift Maine over Vermont, 64-59",
       "url": "https://goblackbears.com/news/2026/12/31/womens-basketball-sains-28-points-lift-maine-over-vermont-64-59",
@@ -80,15 +89,6 @@
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/27/IMG_4914.jpg",
       "published": "Sun, 27 Dec 2026 10:45:00 EST",
       "sport": "Men's Ice Hockey",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Men's basketball falls against Merrimack on Monday afternoon",
-      "url": "https://goblackbears.com/news/2026/12/21/mens-basketball-mens-basketball-falls-against-merrimack-on-monday-afternoon",
-      "summary": "The University of Maine men's basketball program was defeated by Merrimack on Monday afternoon.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/DSC00107__1_.jpg",
-      "published": "Mon, 21 Dec 2026 16:01:00 EST",
-      "sport": "Men's Basketball",
       "source": "goblackbears"
     },
     {
@@ -227,6 +227,15 @@
       "source": "goblackbears"
     },
     {
+      "title": "Men's basketball falls against Merrimack on Monday afternoon",
+      "url": "https://goblackbears.com/news/2026/12/21/mens-basketball-mens-basketball-falls-against-merrimack-on-monday-afternoon",
+      "summary": "The University of Maine men's basketball program was defeated by Merrimack on Monday afternoon.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/DSC00107__1_.jpg",
+      "published": "Mon, 21 Dec 2026 16:01:00 EST",
+      "sport": "Men's Basketball",
+      "source": "goblackbears"
+    },
+    {
       "title": "PREVIEW: Men's basketball hosts Merrimack in final home game of 2026",
       "url": "https://goblackbears.com/news/2026/12/20/mens-basketball-preview-mens-basketball-hosts-merrimack-in-final-home-game-of-2026",
       "summary": "The University of Maine men's basketball program will host Merrimack on Monday, Dec. 21.",
@@ -277,15 +286,6 @@
       "summary": "The University of Maine men's basketball program was defeated by Stony Brook on Saturday afternoon.",
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/DSC00248.jpg",
       "published": "Sat, 5 Dec 2026 17:44:00 EST",
-      "sport": "Men's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "PREVIEW: Men's basketball hosts Stony Brook on Saturday afternoon",
-      "url": "https://goblackbears.com/news/2026/12/4/mens-basketball-preview-mens-basketball-hosts-stony-brook-on-saturday-afternoon",
-      "summary": "The University of Maine men's basketball program will play host to Stony Brook on Saturday, Dec. 5.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/562A5070.jpg",
-      "published": "Fri, 4 Dec 2026 14:00:00 EST",
       "sport": "Men's Basketball",
       "source": "goblackbears"
     },
@@ -378,6 +378,606 @@
       "published": "Thu, 12 Nov 2026 10:30:00 EST",
       "sport": "Football",
       "source": "goblackbears"
+    },
+    {
+      "title": "UMaine men\u2019s hockey desperate to get dreadful power play going vs. Miami this weekend",
+      "url": "https://www.bangordailynews.com/2027/01/01/sports/college-ice-hockey/umaine-mens-hockey-miami-power-play-joam40zk0w/",
+      "summary": "UMaine's power play has gone a dreadful 2-for-40 for a 5% success rate.",
+      "image": "",
+      "published": "Fri, 01 Jan 2027 06:00:00 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Newcomer Malachi McKinnon counting down the minutes to UMaine men\u2019s hockey debut",
+      "url": "https://www.bangordailynews.com/2026/12/31/sports/college-ice-hockey/umaine-mens-hockey-malachi-mckinnon-debut-joam40zk0w/",
+      "summary": "The left winger McKinnon joined the Black Bears on Sunday after playing for the Youngstown Phantoms of the United States Hockey League.",
+      "image": "",
+      "published": "Thu, 31 Dec 2026 06:00:00 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMaine men\u2019s hockey adding USHL standout to roster next semester",
+      "url": "https://www.bangordailynews.com/2026/12/23/sports/college-ice-hockey/umaine-men-hockey-malachi-mckinnon-ushl/",
+      "summary": "Malachi McKinnon could provide the Black Bears\u2019 punchless power play with a badly needed boost.",
+      "image": "",
+      "published": "Wed, 23 Dec 2026 16:50:06 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Analysis: UMaine hopes to ride momentum of dramatic Army tie into the 2nd half of the season",
+      "url": "https://www.bangordailynews.com/2026/12/22/sports/college-ice-hockey/umaine-hockey-army-tie-turnaround-momentum/",
+      "summary": "The Black Bears needed a good performance and a result \u2014 and they got one.",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 16:38:16 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Boston College suspends men\u2019s hockey program after hazing investigation",
+      "url": "https://www.bangordailynews.com/2026/12/21/sports/college-ice-hockey/boston-college-suspends-mens-hockey-program-hazing/",
+      "summary": "Boston College beat the University of Maine in a pair of games in November.",
+      "image": "",
+      "published": "Mon, 21 Dec 2026 21:21:00 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Tribune Content Agency"
+    },
+    {
+      "title": "UMaine hockey earns tie with late, extra-attacker goal",
+      "url": "https://www.bangordailynews.com/2026/12/19/sports/umaine-hockey-earns-tie-with-late-extra-attacker-goal/",
+      "summary": "UMaine junior defenseman and Bemidji State transfer Isa Parekh tied it with 19 seconds remaining.",
+      "image": "",
+      "published": "Sun, 20 Dec 2026 01:24:00 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "3 former UMaine women\u2019s ice hockey standouts playing on the biggest stage in the PWHL",
+      "url": "https://www.bangordailynews.com/2026/12/18/sports/college-ice-hockey/umaine-women-ice-hockey-standouts-pwhl/",
+      "summary": "Right wing Tereza Vanisova, UMaine\u2019s all-time leading scorer, is in her second season with the Vancouver Goldeneyes.",
+      "image": "",
+      "published": "Fri, 18 Dec 2026 16:06:06 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Goal-starved UMaine hockey faces surprise 19th-ranked Army on Saturday",
+      "url": "https://www.bangordailynews.com/2026/12/16/sports/college-ice-hockey/orono-maine-umaine-black-bears-army-west-point-hockey-preview/",
+      "summary": "UMaine is 60th among 62 Division I teams for points scored per game.",
+      "image": "",
+      "published": "Wed, 16 Dec 2026 18:28:42 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMaine men\u2019s hockey coach frustrated by lack of scoring punch",
+      "url": "https://www.bangordailynews.com/2026/12/12/sports/college-ice-hockey/umaine-mens-hockey-coach-frustrated-by-lack-of-scoring-punch/",
+      "summary": "\"I have never been around a team like this that continues to play hard and creates (scoring) chances but can\u2019t score,\u201d said coach Ben Barr.",
+      "image": "",
+      "published": "Sat, 12 Dec 2026 15:30:00 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMass Lowell 3rd-string goalie shuts out UMaine hockey team",
+      "url": "https://www.bangordailynews.com/2026/12/11/sports/college-ice-hockey/umass-lowell-shuts-out-umaine-hockey/",
+      "summary": "UMaine fell to 7-10-1 and has now lost five of its last six games.",
+      "image": "",
+      "published": "Sat, 12 Dec 2026 03:11:00 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMaine hockey\u2019s Sam Alfano loving life in Orono after spending a year at Arizona State",
+      "url": "https://www.bangordailynews.com/2026/12/10/sports/college-ice-hockey/umaine-men-hockey-sam-alfano-arizona-state-transfer/",
+      "summary": "For Alfano, leaving behind Arizona's year-round warmth for Maine was purely a \"hockey decision.\"",
+      "image": "",
+      "published": "Thu, 10 Dec 2026 15:35:09 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Can UMaine hockey\u2019s win at UNH finally get the Black Bears going?",
+      "url": "https://www.bangordailynews.com/2026/12/08/sports/college-ice-hockey/analysis-can-umaine-hockeys-win-at-unh-finally-get-the-black-bears-going-joam40zk0w/",
+      "summary": "The 2-1 overtime win snapped the Black Bears' four-game losing streak.",
+      "image": "",
+      "published": "Tue, 08 Dec 2026 06:00:00 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Sully Scholle nets game-winner in OT as UMaine men\u2019s hockey beats UNH",
+      "url": "https://www.bangordailynews.com/2026/12/05/sports/college-ice-hockey/sully-scholle-nets-game-winner-in-ot-as-umaine-mens-hockey-beats-unh/",
+      "summary": "Sully Scholle snapped an 11-game pointless streak in dramatic fashion, scoring with 1:22 left in overtime to give UMaine a 2-1 win over UNH.",
+      "image": "",
+      "published": "Sun, 06 Dec 2026 04:43:59 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UNH women\u2019s hockey humbles UMaine in front of Hockey East record crowd",
+      "url": "https://www.bangordailynews.com/2026/12/05/sports/college-ice-hockey/unh-womens-hockey-humbles-umaine/",
+      "summary": "UMaine and UNH women\u2019s ice hockey teams set a Hockey East attendance record Friday, with 4,315 fans turning out for their game in Orono.",
+      "image": "",
+      "published": "Sat, 05 Dec 2026 17:16:28 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UNH hands UMaine hockey its 4th straight loss",
+      "url": "https://www.bangordailynews.com/2026/12/04/sports/college-ice-hockey/unh-beats-umaine-hockey-4th-loss/",
+      "summary": "The teams will play again Saturday night at 7 p.m.",
+      "image": "",
+      "published": "Sat, 05 Dec 2026 02:57:22 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Slumping UMaine men\u2019s hockey desperate to turn things around against rival New Hampshire",
+      "url": "https://www.bangordailynews.com/2026/12/03/sports/college-ice-hockey/umaine-men-hockey-scoring-unh-turnaround-hopes/",
+      "summary": "The issue for UMaine all season has been its anemic scoring.",
+      "image": "",
+      "published": "Thu, 03 Dec 2026 19:05:08 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMaine and UNH women\u2019s hockey hope to shatter single-game Hockey East attendance record",
+      "url": "https://www.bangordailynews.com/2026/12/03/sports/college-ice-hockey/umaine-unh-women-hockey-east-attendance-record/",
+      "summary": "ORONO, Maine \u2014 University of Maine women\u2019s ice hockey coach Alex Gettens said Wednesday night that more than 3,000 tickets have already been sold for Friday night\u2019s Hockey East game against arch-rival New Hampshire at Alfond Arena. \u200bThe Black Bears and Wildcats are looking to break the Hockey East attendance record, set by Boston College [&#8230;]",
+      "image": "",
+      "published": "Thu, 03 Dec 2026 16:00:58 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMaine hockey facing Cornell at Madison Square Garden in battle of struggling teams",
+      "url": "https://www.bangordailynews.com/2026/11/27/sports/college-ice-hockey/umaine-hockey-vs-cornell-madison-square-garden-preview/",
+      "summary": "It is the first time in UMaine\u2019s 50-year hockey history that the team has played at Madison Square Garden.",
+      "image": "",
+      "published": "Fri, 27 Nov 2026 16:36:01 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Analysis: UMaine hockey needs more production from veteran forwards",
+      "url": "https://www.bangordailynews.com/2026/11/24/sports/college-ice-hockey/umaine-hockey-veteran-forwards-stuggles/",
+      "summary": "UMaine sixth-year hockey coach Ben Barr might as well give more ice time to the newcomers while hoping the struggling veterans can find their game.",
+      "image": "",
+      "published": "Tue, 24 Nov 2026 18:01:46 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "BC men\u2019s hockey hangs on for win over UMaine",
+      "url": "https://www.bangordailynews.com/2026/11/21/sports/college-ice-hockey/bc-mens-hockey-hangs-on-for-win-over-umaine/",
+      "summary": "The Eagles scored goals just 13 seconds apart late in the first period and hung on for a 4-3 victory over the Black Bears.",
+      "image": "",
+      "published": "Sun, 22 Nov 2026 02:52:56 +0000",
+      "sport": "College Ice Hockey",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Kaliyah Sain leads UMaine women\u2019s basketball to league-opening win over defending champ UVM",
+      "url": "https://www.bangordailynews.com/2026/12/31/sports/college-basketball/umaine-womens-basketball-win-uvm/",
+      "summary": "The senior forward shot 9-for-16 from the floor and had seven rebounds as the Black Bears improved to 6-8 overall.",
+      "image": "",
+      "published": "Thu, 31 Dec 2026 22:43:00 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Analysis: UMaine women\u2019s basketball hopes tough non-conference slate bolsters potential in America East play",
+      "url": "https://www.bangordailynews.com/2026/12/30/sports/college-basketball/umaine-women-vermont-america-east-new-years-eve-game-preview/",
+      "summary": "The UMaine women will have a rematch against Vermont, which won last year's America East championship game.",
+      "image": "",
+      "published": "Wed, 30 Dec 2026 16:54:01 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Merrimack College men\u2019s basketball uses strong 2nd half to subdue UMaine",
+      "url": "https://www.bangordailynews.com/2026/12/21/sports/college-basketball/merrimack-college-mens-basketball-beats-umaine/",
+      "summary": "The Warriors outscored The Black Bears 41-22 in the second half to pull away for a 72-56 win.",
+      "image": "",
+      "published": "Tue, 22 Dec 2026 00:31:00 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "George Washington women\u2019s basketball beats UMaine",
+      "url": "https://www.bangordailynews.com/2026/12/21/sports/college-basketball/george-washington-womens-basketball-beats-umaine/",
+      "summary": "The Black Bears will take a three-game losing streak into their Dec. 31 America East opener against defending champ Vermont.",
+      "image": "",
+      "published": "Mon, 21 Dec 2026 23:03:00 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Rhode Island women\u2019s basketball pulls away from UMaine for 62-39 win",
+      "url": "https://www.bangordailynews.com/2026/12/14/sports/college-basketball/rhode-island-womens-basketball-beats-umaine/",
+      "summary": "It was the sixth loss in the last seven games for the Black Bears.",
+      "image": "",
+      "published": "Mon, 14 Dec 2026 21:00:00 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "BU men\u2019s basketball uses strong second half to coast to victory over UMaine",
+      "url": "https://www.bangordailynews.com/2026/12/12/sports/college-basketball/bu-mens-basketball-uses-strong-second-half-to-coast-to-victory-over-umaine/",
+      "summary": "BU improved to 8-4 while UMaine fell to 5-9 after losing its third straight game.",
+      "image": "",
+      "published": "Sat, 12 Dec 2026 23:04:19 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Former Miss Maine basketball Lizzy Gruber thriving in bigger role for UMaine",
+      "url": "https://www.bangordailynews.com/2026/12/11/sports/college-basketball/former-miss-maine-basketball-lizzy-gruber-umaine-joam40zk0w/",
+      "summary": "Entering Sunday\u2019s game at the University of Rhode Island, the 6-foot-4 center is averaging 10.7 points and seven rebounds per game.",
+      "image": "",
+      "published": "Fri, 11 Dec 2026 06:00:00 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Fairfield women\u2019s basketball uses 2nd-half surge to cruise past UMaine",
+      "url": "https://www.bangordailynews.com/2026/12/09/sports/college-basketball/fairfield-womens-basketball-beats-umaine/",
+      "summary": "The Black Bears' next game will be at the University of Rhode Island.",
+      "image": "",
+      "published": "Thu, 10 Dec 2026 01:48:00 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "DePaul dominates 2nd half to cruise past UMaine men\u2019s basketball",
+      "url": "https://www.bangordailynews.com/2026/12/09/sports/college-basketball/umaine-mens-basketball-depaul-loss/",
+      "summary": "The Black Bears went into intermission with a 5-point lead only for the Blue Demons to bounce back.",
+      "image": "",
+      "published": "Wed, 09 Dec 2026 16:03:34 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Michigan State women\u2019s basketball deals UMaine its 4th straight loss",
+      "url": "https://www.bangordailynews.com/2026/12/03/sports/college-basketball/michigan-state-womens-basketball-deals-umaine-4th-straight-loss/",
+      "summary": "Michigan State improved to 8-1 while UMaine fell to 4-5.",
+      "image": "",
+      "published": "Fri, 04 Dec 2026 02:43:20 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "With leading scorer Lala Woods out for the season, UMaine women\u2019s basketball must adapt",
+      "url": "https://www.bangordailynews.com/2026/12/02/sports/college-basketball/umaine-womens-basketball-without-leading-scorer-lala-woods/",
+      "summary": "The Black Bears have played three games without Woods since she suffered the knee injury in an overtime win over Virginia Commonwealth University.",
+      "image": "",
+      "published": "Wed, 02 Dec 2026 19:16:26 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMaine\u2019s Morse Arena on schedule; will open next December",
+      "url": "https://www.bangordailynews.com/2026/12/01/sports/college-basketball/umaine-morse-arena-under-construction/",
+      "summary": "The arena will be named after Phillip and Susan Morse, UMaine alums who provided the university with a $10 million naming gift.",
+      "image": "",
+      "published": "Wed, 02 Dec 2026 01:29:41 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMaine women\u2019s basketball loses leading scorer for season due to knee injury",
+      "url": "https://www.bangordailynews.com/2026/11/30/sports/college-basketball/umaine-womens-basketball-lala-woods-knee-injury/",
+      "summary": "Lala Woods injured her left knee in an 85-80 overtime win over Virginia Commonwealth University on Nov. 19.",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 00:14:18 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Niagara upends UMaine men\u2019s hoops in Lafayette tourney final",
+      "url": "https://www.bangordailynews.com/2026/11/29/sports/niagara-upends-umaine-mens-hoops-in-lafayette-tourney-final/",
+      "summary": "The Purple Eagles rattled off a 26-10 run to open the second half and built a 19-point lead on their way to a 89-80 win.",
+      "image": "",
+      "published": "Sun, 29 Nov 2026 22:20:32 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMaine men\u2019s basketball beats Lafayette for second tourney win",
+      "url": "https://www.bangordailynews.com/2026/11/28/sports/college-basketball/umaine-mens-basketball-beats-lafayette-for-second-tourney-win/",
+      "summary": "Hudson Franz scored a game-high 20 points and Caleb Crawford had four of his 13 points in an important 8-0 run late in the game.",
+      "image": "",
+      "published": "Sun, 29 Nov 2026 01:48:43 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Tulane women\u2019s basketball uses 14-3 fourth-quarter run to subdue UMaine",
+      "url": "https://www.bangordailynews.com/2026/11/28/sports/college-basketball/tulane-fourth-quarter-run-to-subdue-umaine-womens-basketball/",
+      "summary": "Tulane improved to 6-1 while UMaine fell to 4-4 and suffered its third straight loss.",
+      "image": "",
+      "published": "Sat, 28 Nov 2026 19:15:54 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Nationally ranked Kentucky women\u2019s basketball routs UMaine",
+      "url": "https://www.bangordailynews.com/2026/11/27/sports/college-basketball/kentucky-womens-basketball-routs-umaine/",
+      "summary": "The Black Bears will take on Tulane from Louisiana on Saturday at 11 a.m. in their final Daytona Beach Classic game.",
+      "image": "",
+      "published": "Sat, 28 Nov 2026 02:13:05 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMaine men\u2019s basketball edges Le Moyne in overtime behind Franz\u2019s late heroics",
+      "url": "https://www.bangordailynews.com/2026/11/27/sports/college-basketball/umaine-mens-basketball-beats-le-moyne/",
+      "summary": "The Black Bears will play Lafayette on Saturday at 4:30 and Niagara on Sunday at noon.",
+      "image": "",
+      "published": "Sat, 28 Nov 2026 00:01:37 +0000",
+      "sport": "College Basketball",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Jack Bicknell, former UMaine and BC head football coach, dies at 88",
+      "url": "https://www.bangordailynews.com/2026/12/23/sports/college-football/jack-bicknell-former-umaine-and-bc-head-football-coach-dies/",
+      "summary": "\"Cowboy Jack\" Bicknell coached at the University of Maine from 1976 to 1980.",
+      "image": "",
+      "published": "Wed, 23 Dec 2026 22:14:00 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "The Associated Press"
+    },
+    {
+      "title": "UMaine football\u2019s 2 starting quarterbacks and a co-captain hit the transfer portal after a 1-10 season",
+      "url": "https://www.bangordailynews.com/2026/12/15/sports/college-football/umaine-football-quarterbacks-cocaptain-transfer-portal/",
+      "summary": "The Black Bears set school records for losses in a season and consecutive losses.",
+      "image": "",
+      "published": "Tue, 15 Dec 2026 18:28:43 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMaine football co-captain enters NCAA transfer portal",
+      "url": "https://www.bangordailynews.com/2026/12/02/sports/college-football/umaine-football-co-captain-enters-ncaa-transfer-portal/",
+      "summary": "Anthony Iliano was a three-year starter for the Black Bears and played in 33 career games.",
+      "image": "",
+      "published": "Wed, 02 Dec 2026 23:08:33 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMaine punter named to All-New England Division I team",
+      "url": "https://www.bangordailynews.com/2026/11/30/sports/college-football/umaine-punter-anthony-pecorella-all-new-england-division-i-team/",
+      "summary": "Anthony Pecorella averaged a program-record 43.9 yards per punt for the Black Bears.",
+      "image": "",
+      "published": "Tue, 01 Dec 2026 00:21:17 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "6 UMaine football players named to All-CAA teams; 3 more earn honorable mentions",
+      "url": "https://www.bangordailynews.com/2026/11/24/sports/college-football/umaine-football-players-all-caa-teams/",
+      "summary": "All-Coastal Athletic Association teams are chosen by the coaches.",
+      "image": "",
+      "published": "Tue, 24 Nov 2026 22:49:57 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMaine football coach Jordan Stevens will return after one\u00a0of the program\u2019s worst\u00a0seasons",
+      "url": "https://www.bangordailynews.com/2026/11/24/sports/college-football/umaine-football-coach-jordan-stevens-will-return-after-bad-season/",
+      "summary": "The Black Bears set program records for most losses in a season and longest losing streak in one campaign.",
+      "image": "",
+      "published": "Tue, 24 Nov 2026 21:32:19 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Just how bad was UMaine football\u2019s 2026 season? We ran the numbers.",
+      "url": "https://www.bangordailynews.com/2026/11/24/sports/college-football/umaine-football-2026-season-analysis-joam40zk0w/",
+      "summary": "The Black Bears finished a nightmarish season at 1-10, setting a school record for losses in a season.",
+      "image": "",
+      "published": "Tue, 24 Nov 2026 06:00:00 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMaine football ends miserable season with loss to UNH",
+      "url": "https://www.bangordailynews.com/2026/11/21/sports/college-football/umaine-football-ends-miserable-season-with-loss-to-unh/",
+      "summary": "UMaine finished with a school-record number of losses, and its 10-game losing streak is the longest single-season skid in school history.",
+      "image": "",
+      "published": "Sat, 21 Nov 2026 21:28:05 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Former UMaine football coach Jack Cosgrove reflects on career before Ring of Honor induction",
+      "url": "https://www.bangordailynews.com/2026/11/18/sports/college-football/umaine-football-coach-jack-cosgrove-ring-of-honor/",
+      "summary": "Cosgrove, who amassed 129 victories in 23 years at UMaine, is the program\u2019s all-time winningest coach.",
+      "image": "",
+      "published": "Wed, 18 Nov 2026 21:15:50 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Trey Stewart"
+    },
+    {
+      "title": "Analysis: UMaine football seeking to salvage forgettable season with win over rival UNH",
+      "url": "https://www.bangordailynews.com/2026/11/17/sports/college-football/umaine-football-vs-unh-preview/",
+      "summary": "Maine is in danger of setting the school record for losses in a season, dating back to 1892.",
+      "image": "",
+      "published": "Tue, 17 Nov 2026 19:48:22 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMaine football travels to Albany for CAA contest; MMA hosts Husson",
+      "url": "https://www.bangordailynews.com/2026/11/13/sports/college-football/umaine-football-albany-mma-husson/",
+      "summary": "The Black Bears have won seven of their last eight meetings with Albany. Husson has won four of its last five games.",
+      "image": "",
+      "published": "Fri, 13 Nov 2026 20:04:59 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Blocked extra point in OT proves costly as UMaine football loses 8th-straight",
+      "url": "https://www.bangordailynews.com/2026/10/31/sports/college-football/umaine-football-loses-8th-straight-rhode-island/",
+      "summary": "UMaine had plenty of opportunities to snap its seven-game losing streak during Saturday\u2019s game against rival Rhode Island.",
+      "image": "",
+      "published": "Sat, 31 Oct 2026 23:02:08 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMaine football seeking to snap 7-game losing streak",
+      "url": "https://www.bangordailynews.com/2026/10/30/sports/college-football/umaine-football-vs-university-of-rhode-island/",
+      "summary": "Saturday's game will be the Black Bears\u2019 94th meeting with the University of Rhode Island dating back to 1911.",
+      "image": "",
+      "published": "Fri, 30 Oct 2026 18:48:52 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "The woes\u00a0at the root of UMaine\u00a0football\u2019s offensive issues",
+      "url": "https://www.bangordailynews.com/2026/10/29/sports/college-football/umaine-football-offensive-woes-joam40zk0w/",
+      "summary": "Statistics can be misleading at times.",
+      "image": "",
+      "published": "Thu, 29 Oct 2026 05:00:00 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMaine football hosting Campbell for Homecoming game",
+      "url": "https://www.bangordailynews.com/2026/10/23/sports/college-football/umaine-football-campbell-university-homecoming-game-2026/",
+      "summary": "UMaine is 0-3 at home this season and facing a Campbell team that boasts one of the nation\u2019s most potent offenses.",
+      "image": "",
+      "published": "Fri, 23 Oct 2026 17:56:30 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Turnovers were UMaine football\u2019s undoing in its 6th-straight loss",
+      "url": "https://www.bangordailynews.com/2026/10/20/sports/college-football/umaine-football-loses-6th-straight-joam40zk0w/",
+      "summary": "Three lost fumbles, two by slotback/running back Nick Laughlin and another by quarterback Caden Drezek, proved costly.",
+      "image": "",
+      "published": "Tue, 20 Oct 2026 05:00:00 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMaine football looking to snap 5-game losing\u00a0streak",
+      "url": "https://www.bangordailynews.com/2026/10/17/sports/college-football/umaine-football-looking-to-snap-5-game-losing-streak-joam40zk0w/",
+      "summary": "UMaine is 1-5 overall and 1-2 in the Coastal Athletic Association going into Saturday's game with Bryant University.",
+      "image": "",
+      "published": "Sat, 17 Oct 2026 05:00:00 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Struggling UMaine football prepping for Bryant with new offensive\u00a0coordinator",
+      "url": "https://www.bangordailynews.com/2026/10/14/sports/college-football/umaine-football-bryant-new-offensive-coordinator-joam40zk0w/",
+      "summary": "Sean Green is trying to improve an offense that is one of the worst in the conference.",
+      "image": "",
+      "published": "Wed, 14 Oct 2026 05:00:00 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "UMaine football players must step up after firing of offensive coordinator",
+      "url": "https://www.bangordailynews.com/2026/10/07/sports/college-football/black-bears-umaine-football-offensive-coordinator-fired/",
+      "summary": "There is plenty of blame to go around in all areas of the game: offense, defense and special teams.",
+      "image": "",
+      "published": "Wed, 07 Oct 2026 16:37:09 +0000",
+      "sport": "College Football",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Watch: Fan surprises NBA player Donovan Clingan with his late mother\u2019s UMaine jersey",
+      "url": "https://www.bangordailynews.com/2026/12/27/sports/professional-basketball/donovan-clingan-umaine-stacey-porrini-mother-jersey/",
+      "summary": "A basketball fan gave the Portland Trail Blazers center a special Christmas gift honoring his mother, a former UMaine basketball standout.",
+      "image": "",
+      "published": "Sun, 27 Dec 2026 18:16:00 +0000",
+      "sport": "Professional Basketball",
+      "source": "bdn",
+      "author": "Wendy Watkins"
+    },
+    {
+      "title": "College sports bill could have major implications for UMaine Athletics",
+      "url": "https://www.bangordailynews.com/2026/12/24/sports/college/umaine-protect-college-sports-act-impact-reaction/",
+      "summary": "Without amendments, it could pose a significant challenge to college ice hockey.",
+      "image": "",
+      "published": "Thu, 24 Dec 2026 14:42:44 +0000",
+      "sport": "College sports",
+      "source": "bdn",
+      "author": "Larry Mahoney"
+    },
+    {
+      "title": "Orono\u2019s Moritz Wutzler hails from Germany. Through sports he\u2019s getting used to life in Maine.",
+      "url": "https://www.bangordailynews.com/2026/12/18/sports/high-school-basketball/orono-basketball-moritz-wutzler/",
+      "summary": "The 6-foot-4 junior played soccer in the fall. Now, he\u2019s getting valuable minutes for the Red Riot basketball team.",
+      "image": "",
+      "published": "Fri, 18 Dec 2026 19:44:00 +0000",
+      "sport": "High School Basketball",
+      "source": "bdn",
+      "author": "Trey Stewart"
     }
   ]
 }
