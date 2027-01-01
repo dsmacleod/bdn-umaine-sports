@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T19:14:21.926817+00:00",
+  "last_updated": "2027-01-01T09:22:36.536553+00:00",
   "conferences": {
     "mhockey": {
       "teams": [
@@ -373,12 +373,12 @@
             "ga": 34
           },
           "overall": {
-            "gp": 18,
+            "gp": 19,
             "w": 8,
-            "l": 10,
+            "l": 11,
             "t": 0,
-            "gf": 57,
-            "ga": 47
+            "gf": 59,
+            "ga": 52
           },
           "is_umaine": false
         },
@@ -627,21 +627,39 @@
       "teams": [
         {
           "school": "Bryant",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "10-3",
-          "pct": ".000",
-          "streak": "L1",
+          "conference": "1-0",
+          "conference_pct": "1.000",
+          "overall": "11-3",
+          "pct": "1.000",
+          "streak": "W1",
           "is_umaine": false
         },
         {
-          "school": "Vermont",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "10-4",
-          "pct": ".000",
-          "streak": "W4",
+          "school": "UMBC",
+          "conference": "1-0",
+          "conference_pct": "1.000",
+          "overall": "9-6",
+          "pct": "1.000",
+          "streak": "W2",
           "is_umaine": false
+        },
+        {
+          "school": "UMass Lowell",
+          "conference": "1-0",
+          "conference_pct": "1.000",
+          "overall": "8-7",
+          "pct": "1.000",
+          "streak": "W1",
+          "is_umaine": false
+        },
+        {
+          "school": "Maine",
+          "conference": "1-0",
+          "conference_pct": "1.000",
+          "overall": "6-8",
+          "pct": "1.000",
+          "streak": "W1",
+          "is_umaine": true
         },
         {
           "school": "NJIT",
@@ -653,17 +671,8 @@
           "is_umaine": false
         },
         {
-          "school": "New Hampshire",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "10-5",
-          "pct": ".000",
-          "streak": "W1",
-          "is_umaine": false
-        },
-        {
-          "school": "UAlbany",
-          "conference": "0-0",
+          "school": "Vermont",
+          "conference": "0-1",
           "conference_pct": ".000",
           "overall": "10-5",
           "pct": ".000",
@@ -671,40 +680,31 @@
           "is_umaine": false
         },
         {
+          "school": "New Hampshire",
+          "conference": "0-1",
+          "conference_pct": ".000",
+          "overall": "10-6",
+          "pct": ".000",
+          "streak": "L1",
+          "is_umaine": false
+        },
+        {
+          "school": "UAlbany",
+          "conference": "0-1",
+          "conference_pct": ".000",
+          "overall": "10-6",
+          "pct": ".000",
+          "streak": "L2",
+          "is_umaine": false
+        },
+        {
           "school": "Binghamton",
-          "conference": "0-0",
+          "conference": "0-1",
           "conference_pct": ".000",
-          "overall": "9-6",
+          "overall": "9-7",
           "pct": ".000",
-          "streak": "W1",
+          "streak": "L1",
           "is_umaine": false
-        },
-        {
-          "school": "UMBC",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "8-6",
-          "pct": ".000",
-          "streak": "W1",
-          "is_umaine": false
-        },
-        {
-          "school": "UMass Lowell",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "7-7",
-          "pct": ".000",
-          "streak": "L3",
-          "is_umaine": false
-        },
-        {
-          "school": "Maine",
-          "conference": "0-0",
-          "conference_pct": ".000",
-          "overall": "5-8",
-          "pct": ".000",
-          "streak": "L3",
-          "is_umaine": true
         }
       ]
     },
