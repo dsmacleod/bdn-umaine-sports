@@ -1,6 +1,24 @@
 {
-  "last_updated": "2027-01-01T19:14:00.700785+00:00",
+  "last_updated": "2027-01-02T08:50:12.141243+00:00",
   "articles": [
+    {
+      "title": "#14 RedHawks top men's hockey, 3-1",
+      "url": "https://goblackbears.com/news/2027/1/1/mens-ice-hockey-14-redhawks-top-mens-hockey-3-1",
+      "summary": "Judah Makway scored his first goal as a Black Bear.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2027/1/1/IMG_2466.jpg",
+      "published": "Fri, 1 Jan 2027 23:50:00 EST",
+      "sport": "Men's Ice Hockey",
+      "source": "goblackbears"
+    },
+    {
+      "title": "PREVIEW: Women's Basketball set to host Bryant",
+      "url": "https://goblackbears.com/news/2027/1/1/preview-womens-basketball-set-to-host-bryant",
+      "summary": "ORONO, Maine -- The University of Maine women's basketball team returns to action when it hosts Bryant on Saturday, Jan. 2 at 1 p.m. The Black Bears have won seven-straight at home in the head-to-head series with the Bulldogs.",
+      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2027/1/1/gruber-vermont.png",
+      "published": "Fri, 1 Jan 2027 14:14:00 EST",
+      "sport": "Women's Basketball",
+      "source": "goblackbears"
+    },
     {
       "title": "PREVIEW: Men's basketball opens up America East action at Bryant on Saturday",
       "url": "https://goblackbears.com/news/2027/1/1/mens-basketball-preview-mens-basketball-opens-up-america-east-action-at-bryant-on-saturday",
@@ -146,15 +164,6 @@
       "source": "goblackbears"
     },
     {
-      "title": "PREVIEW: Men's hockey set for single game at UMass Lowell on Friday",
-      "url": "https://goblackbears.com/news/2026/12/6/mens-ice-hockey-preview-mens-hockey-set-for-single-game-at-umass-lowell-on-friday",
-      "summary": "The Black Bears and River Hawks will meet in Hockey East action at the Tsongas Center.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/IMG_5001.jpg",
-      "published": "Sun, 6 Dec 2026 15:32:00 EST",
-      "sport": "Men's Ice Hockey",
-      "source": "goblackbears"
-    },
-    {
       "title": "Gruber scores 20 in loss at George Washington",
       "url": "https://goblackbears.com/news/2026/12/21/womens-basketball-gruber-scores-20-in-loss-at-george-washington",
       "summary": "Lizzy Gruber scored a game-high 20 points, but the University of Maine women's basketball team fell 74\u201354 to George Washington on Monday afternoon at the Charles E. Smith Center.",
@@ -214,15 +223,6 @@
       "summary": "ORONO, Maine -- The University of Maine women's basketball team returns to Portland when it hosts Fairfield on Wednesday at 6 p.m. at the Portland Expo.\u00a0Tickets remain available and can be purchased by visiting GoBlackBears.com/tickets.",
       "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/fitzpatrick-key-bank.png",
       "published": "Tue, 8 Dec 2026 10:17:00 EST",
-      "sport": "Women's Basketball",
-      "source": "goblackbears"
-    },
-    {
-      "title": "Gruber's double-double leads Maine past Quinnipiac, 80-58",
-      "url": "https://goblackbears.com/news/2026/12/6/womens-basketball-grubers-double-double-leads-maine-past-quinnipiac-80-58",
-      "summary": "ORONO, Maine -- Lizzy Gruber scored a career-high 24 points, grabbed 11 rebounds and handed out a career-best seven assists as the University of\u00a0Maine women's basketball team defeated Quinnipiac, 80-58, Sunday afternoon at Memorial Gymnasium. Kaliyah Sain added 21 points and six rebounds, helping the Black Bears improve to 5-5.",
-      "image": "https://goblackbears.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/Gruber-QU-edit.png",
-      "published": "Sun, 6 Dec 2026 15:27:00 EST",
       "sport": "Women's Basketball",
       "source": "goblackbears"
     },
